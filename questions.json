@@ -1,0 +1,6703 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Preguntas diarias Factopolis — subir a GitHub o servidor",
+    "instrucciones": "Pon este archivo en tu repositorio de GitHub y actualiza QUESTIONS_URL en el HTML con la URL raw",
+    "ejemplo_url": "https://raw.githubusercontent.com/TU_USUARIO/factopolis/main/questions.json",
+    "start_date": "2026-04-15",
+    "total_days": 120,
+    "end_date": "2026-08-12"
+  },
+  "20260415": {
+    "q0": {
+      "q": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+      "opts": [
+        "186",
+        "206",
+        "226",
+        "246"
+      ],
+      "ans": 1,
+      "exp": "El cuerpo humano adulto tiene 206 huesos. Los bebés nacen con ~270 que se fusionan."
+    },
+    "q1": {
+      "q": "La «Gioconda» fue pintada por Leonardo da ___.",
+      "blank": "Vinci",
+      "hints": [
+        "Empieza por V",
+        "Renacimiento italiano"
+      ],
+      "exp": "Da Vinci pintó la Mona Lisa entre 1503 y 1519. Hoy está en el Louvre de París."
+    },
+    "q2": {
+      "q": "Clasifica: ¿mamífero o reptil?",
+      "cats": [
+        "Mamífero",
+        "Reptil"
+      ],
+      "items": [
+        {
+          "n": "Delfín",
+          "c": 0
+        },
+        {
+          "n": "Cocodrilo",
+          "c": 1
+        },
+        {
+          "n": "Murciélago",
+          "c": 0
+        },
+        {
+          "n": "Iguana",
+          "c": 1
+        },
+        {
+          "n": "Ballena",
+          "c": 0
+        },
+        {
+          "n": "Camaleón",
+          "c": 1
+        }
+      ],
+      "exp": "Mamíferos: Delfín, Murciélago, Ballena. Reptiles: Cocodrilo, Iguana, Camaleón."
+    }
+  },
+  "20260416": {
+    "q0": {
+      "q": "¿En qué país se inventó el papel?",
+      "opts": [
+        "Egipto",
+        "China",
+        "India",
+        "Mesopotamia"
+      ],
+      "ans": 1,
+      "exp": "El papel fue inventado en China hacia el año 105 d.C. por Cai Lun."
+    },
+    "q1": {
+      "q": "La capital de Australia es ___.",
+      "blank": "Canberra",
+      "hints": [
+        "Empieza por C",
+        "No es Sídney"
+      ],
+      "exp": "Canberra, fundada en 1913, es la capital de Australia, no Sídney."
+    },
+    "q2": {
+      "q": "Clasifica estas obras: ¿Cervantes o Shakespeare?",
+      "cats": [
+        "Cervantes",
+        "Shakespeare"
+      ],
+      "items": [
+        {
+          "n": "Don Quijote",
+          "c": 0
+        },
+        {
+          "n": "Hamlet",
+          "c": 1
+        },
+        {
+          "n": "La Galatea",
+          "c": 0
+        },
+        {
+          "n": "Macbeth",
+          "c": 1
+        },
+        {
+          "n": "Novelas ejemplares",
+          "c": 0
+        },
+        {
+          "n": "Romeo y Julieta",
+          "c": 1
+        }
+      ],
+      "exp": "Cervantes: Don Quijote, La Galatea, Novelas ejemplares. Shakespeare: Hamlet, Macbeth, Romeo y Julieta."
+    }
+  },
+  "20260417": {
+    "q0": {
+      "q": "¿Cuál es el elemento más abundante en la corteza terrestre?",
+      "opts": [
+        "Hierro",
+        "Silicio",
+        "Oxígeno",
+        "Aluminio"
+      ],
+      "ans": 2,
+      "exp": "El oxígeno representa el 46% de la corteza, principalmente en óxidos y silicatos."
+    },
+    "q1": {
+      "q": "El compositor del «Himno a la Alegría» fue Ludwig van ___.",
+      "blank": "Beethoven",
+      "hints": [
+        "Empieza por B",
+        "Era sordo al componerla"
+      ],
+      "exp": "Beethoven compuso su 9ª Sinfonía en 1824 siendo casi completamente sordo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿deportes olímpicos de verano o de invierno?",
+      "cats": [
+        "Verano",
+        "Invierno"
+      ],
+      "items": [
+        {
+          "n": "Esgrima",
+          "c": 0
+        },
+        {
+          "n": "Biatlón",
+          "c": 1
+        },
+        {
+          "n": "Judo",
+          "c": 0
+        },
+        {
+          "n": "Curling",
+          "c": 1
+        },
+        {
+          "n": "Kayak",
+          "c": 0
+        },
+        {
+          "n": "Skeleton",
+          "c": 1
+        }
+      ],
+      "exp": "Verano: Esgrima, Judo, Kayak. Invierno: Biatlón, Curling, Skeleton."
+    }
+  },
+  "20260418": {
+    "q0": {
+      "q": "¿Qué país tiene la mayor extensión territorial del mundo?",
+      "opts": [
+        "Canadá",
+        "EE.UU.",
+        "China",
+        "Rusia"
+      ],
+      "ans": 3,
+      "exp": "Rusia ocupa 17,1 millones de km², más de 1,8 veces el tamaño de EE.UU."
+    },
+    "q1": {
+      "q": "«El Pensador» fue creado por el escultor Auguste ___.",
+      "blank": "Rodin",
+      "hints": [
+        "Empieza por R",
+        "París, siglo XIX"
+      ],
+      "exp": "Rodin esculpió El Pensador en 1882. El original está en el Museo Rodin de París."
+    },
+    "q2": {
+      "q": "Clasifica: ¿inventos de Edison o de Tesla?",
+      "cats": [
+        "Edison",
+        "Tesla"
+      ],
+      "items": [
+        {
+          "n": "Fonógrafo",
+          "c": 0
+        },
+        {
+          "n": "Corriente alterna",
+          "c": 1
+        },
+        {
+          "n": "Bombilla",
+          "c": 0
+        },
+        {
+          "n": "Motor de inducción",
+          "c": 1
+        },
+        {
+          "n": "Kinetoscopio",
+          "c": 0
+        },
+        {
+          "n": "Radio (patente)",
+          "c": 1
+        }
+      ],
+      "exp": "Edison: fonógrafo, bombilla, kinetoscopio. Tesla: corriente alterna, motor de inducción, radio."
+    }
+  },
+  "20260419": {
+    "q0": {
+      "q": "¿Cuántos lados tiene un dodecágono?",
+      "opts": [
+        "10",
+        "11",
+        "12",
+        "14"
+      ],
+      "ans": 2,
+      "exp": "Un dodecágono tiene 12 lados. «Dodeca» viene del griego y significa doce."
+    },
+    "q1": {
+      "q": "El océano que separa Europa de América se llama océano ___.",
+      "blank": "Atlántico",
+      "hints": [
+        "Empieza por A",
+        "Nombre mitológico"
+      ],
+      "exp": "El Atlántico lleva el nombre de Atlas, el titán que sostenía el cielo en la mitología griega."
+    },
+    "q2": {
+      "q": "Clasifica: ¿país de África o de América del Sur?",
+      "cats": [
+        "África",
+        "América del Sur"
+      ],
+      "items": [
+        {
+          "n": "Ghana",
+          "c": 0
+        },
+        {
+          "n": "Uruguay",
+          "c": 1
+        },
+        {
+          "n": "Mozambique",
+          "c": 0
+        },
+        {
+          "n": "Paraguay",
+          "c": 1
+        },
+        {
+          "n": "Ruanda",
+          "c": 0
+        },
+        {
+          "n": "Ecuador",
+          "c": 1
+        }
+      ],
+      "exp": "África: Ghana, Mozambique, Ruanda. América del Sur: Uruguay, Paraguay, Ecuador."
+    }
+  },
+  "20260420": {
+    "q0": {
+      "q": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos?",
+      "opts": [
+        "París",
+        "Roma",
+        "Berlín",
+        "Atenas"
+      ],
+      "ans": 3,
+      "exp": "Los primeros Juegos Olímpicos modernos se celebraron en Atenas (Grecia) en 1896."
+    },
+    "q1": {
+      "q": "El pintor de «Los girasoles» fue Vincent van ___.",
+      "blank": "Gogh",
+      "hints": [
+        "Empieza por G",
+        "Holandés postimpresionista"
+      ],
+      "exp": "Van Gogh pintó su famosa serie de Los Girasoles entre 1888 y 1889 en Arlés (Francia)."
+    },
+    "q2": {
+      "q": "Clasifica: ¿continente europeo o asiático?",
+      "cats": [
+        "Europa",
+        "Asia"
+      ],
+      "items": [
+        {
+          "n": "Turquía",
+          "c": 1
+        },
+        {
+          "n": "Hungría",
+          "c": 0
+        },
+        {
+          "n": "Irán",
+          "c": 1
+        },
+        {
+          "n": "Serbia",
+          "c": 0
+        },
+        {
+          "n": "Vietnam",
+          "c": 1
+        },
+        {
+          "n": "Rumanía",
+          "c": 0
+        }
+      ],
+      "exp": "Europa: Hungría, Serbia, Rumanía. Asia: Turquía (mayormente), Irán, Vietnam."
+    }
+  },
+  "20260421": {
+    "q0": {
+      "q": "¿Cuál es el planeta más grande del sistema solar?",
+      "opts": [
+        "Saturno",
+        "Neptuno",
+        "Júpiter",
+        "Urano"
+      ],
+      "ans": 2,
+      "exp": "Júpiter es el planeta más grande, con una masa 318 veces mayor que la de la Tierra."
+    },
+    "q1": {
+      "q": "La novela «Don Quijote de la Mancha» fue escrita por Miguel de ___.",
+      "blank": "Cervantes",
+      "hints": [
+        "Empieza por C",
+        "Escritor del Siglo de Oro"
+      ],
+      "exp": "Miguel de Cervantes publicó la primera parte del Quijote en 1605 y la segunda en 1615."
+    },
+    "q2": {
+      "q": "Clasifica: ¿instrumento de viento o de cuerda?",
+      "cats": [
+        "Viento",
+        "Cuerda"
+      ],
+      "items": [
+        {
+          "n": "Flauta",
+          "c": 0
+        },
+        {
+          "n": "Violín",
+          "c": 1
+        },
+        {
+          "n": "Trompeta",
+          "c": 0
+        },
+        {
+          "n": "Arpa",
+          "c": 1
+        },
+        {
+          "n": "Oboe",
+          "c": 0
+        },
+        {
+          "n": "Cello",
+          "c": 1
+        }
+      ],
+      "exp": "Viento: Flauta, Trompeta, Oboe. Cuerda: Violín, Arpa, Cello."
+    }
+  },
+  "20260422": {
+    "q0": {
+      "q": "¿En qué año se publicó la primera edición de «Harry Potter y la piedra filosofal»?",
+      "opts": [
+        "1995",
+        "1996",
+        "1997",
+        "1998"
+      ],
+      "ans": 2,
+      "exp": "J.K. Rowling publicó el primer Harry Potter en 1997 con la editorial Bloomsbury."
+    },
+    "q1": {
+      "q": "La moneda oficial de Japón es el ___.",
+      "blank": "yen",
+      "hints": [
+        "Empieza por Y",
+        "Símbolo ¥"
+      ],
+      "exp": "El yen japonés (¥) es la tercera moneda de reserva mundial, tras el dólar y el euro."
+    },
+    "q2": {
+      "q": "Clasifica: ¿obras de arte del Renacimiento o del Barroco?",
+      "cats": [
+        "Renacimiento",
+        "Barroco"
+      ],
+      "items": [
+        {
+          "n": "La Última Cena",
+          "c": 0
+        },
+        {
+          "n": "Las Meninas",
+          "c": 1
+        },
+        {
+          "n": "El nacimiento de Venus",
+          "c": 0
+        },
+        {
+          "n": "Judith decapitando a Holofernes",
+          "c": 1
+        },
+        {
+          "n": "La Escuela de Atenas",
+          "c": 0
+        },
+        {
+          "n": "La ronda de noche",
+          "c": 1
+        }
+      ],
+      "exp": "Renacimiento: La Última Cena (Da Vinci), El nacimiento de Venus (Botticelli), La Escuela de Atenas (Rafael). Barroco: Las Meninas (Velázquez), Judith (Gentileschi), La ronda de noche (Rembrandt)."
+    }
+  },
+  "20260423": {
+    "q0": {
+      "q": "¿Cuál es el país con más habitantes de África?",
+      "opts": [
+        "Etiopía",
+        "Kenia",
+        "Sudáfrica",
+        "Nigeria"
+      ],
+      "ans": 3,
+      "exp": "Nigeria supera los 220 millones de habitantes, siendo el país más poblado de África."
+    },
+    "q1": {
+      "q": "El físico que descubrió la penicilina fue Alexander ___.",
+      "blank": "Fleming",
+      "hints": [
+        "Empieza por F",
+        "Premio Nobel 1945"
+      ],
+      "exp": "Alexander Fleming descubrió la penicilina accidentalmente en 1928 al observar un hongo que mataba bacterias."
+    },
+    "q2": {
+      "q": "Clasifica estos elementos químicos: ¿metales o no metales?",
+      "cats": [
+        "Metal",
+        "No metal"
+      ],
+      "items": [
+        {
+          "n": "Oro",
+          "c": 0
+        },
+        {
+          "n": "Oxígeno",
+          "c": 1
+        },
+        {
+          "n": "Hierro",
+          "c": 0
+        },
+        {
+          "n": "Carbono",
+          "c": 1
+        },
+        {
+          "n": "Cobre",
+          "c": 0
+        },
+        {
+          "n": "Nitrógeno",
+          "c": 1
+        }
+      ],
+      "exp": "Metales: Oro, Hierro, Cobre. No metales: Oxígeno, Carbono, Nitrógeno."
+    }
+  },
+  "20260424": {
+    "q0": {
+      "q": "¿En qué año comenzó la Segunda Guerra Mundial?",
+      "opts": [
+        "1937",
+        "1938",
+        "1939",
+        "1940"
+      ],
+      "ans": 2,
+      "exp": "La Segunda Guerra Mundial comenzó el 1 de septiembre de 1939 con la invasión alemana de Polonia."
+    },
+    "q1": {
+      "q": "El país más pequeño del mundo es el Estado de la Ciudad del ___.",
+      "blank": "Vaticano",
+      "hints": [
+        "Empieza por V",
+        "Sede del Papa"
+      ],
+      "exp": "El Vaticano tiene solo 0,44 km² y es el estado independiente más pequeño del mundo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿escritores españoles o latinoamericanos?",
+      "cats": [
+        "Español",
+        "Latinoamericano"
+      ],
+      "items": [
+        {
+          "n": "Lorca",
+          "c": 0
+        },
+        {
+          "n": "Borges",
+          "c": 1
+        },
+        {
+          "n": "Unamuno",
+          "c": 0
+        },
+        {
+          "n": "Neruda",
+          "c": 1
+        },
+        {
+          "n": "Quevedo",
+          "c": 0
+        },
+        {
+          "n": "Vargas Llosa",
+          "c": 1
+        }
+      ],
+      "exp": "Españoles: Lorca, Unamuno, Quevedo. Latinoamericanos: Borges (Argentina), Neruda (Chile), Vargas Llosa (Perú)."
+    }
+  },
+  "20260425": {
+    "q0": {
+      "q": "¿Cuántos metros mide un kilómetro?",
+      "opts": [
+        "100",
+        "500",
+        "1000",
+        "10000"
+      ],
+      "ans": 2,
+      "exp": "Un kilómetro equivale exactamente a 1.000 metros. El prefijo «kilo» significa mil en griego."
+    },
+    "q1": {
+      "q": "El instrumento musical más grande del mundo es el órgano de ___.",
+      "blank": "catedral",
+      "hints": [
+        "Empieza por C",
+        "Edificio religioso"
+      ],
+      "exp": "Los grandes órganos de catedral tienen miles de tubos y pueden alcanzar varias plantas de altura."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales europeas o asiáticas?",
+      "cats": [
+        "Europa",
+        "Asia"
+      ],
+      "items": [
+        {
+          "n": "Varsovia",
+          "c": 0
+        },
+        {
+          "n": "Seúl",
+          "c": 1
+        },
+        {
+          "n": "Praga",
+          "c": 0
+        },
+        {
+          "n": "Bangkok",
+          "c": 1
+        },
+        {
+          "n": "Bucarest",
+          "c": 0
+        },
+        {
+          "n": "Pekín",
+          "c": 1
+        }
+      ],
+      "exp": "Europa: Varsovia, Praga, Bucarest. Asia: Seúl, Bangkok, Pekín."
+    }
+  },
+  "20260426": {
+    "q0": {
+      "q": "¿Cuál es el deporte más practicado del mundo?",
+      "opts": [
+        "Baloncesto",
+        "Béisbol",
+        "Fútbol",
+        "Cricket"
+      ],
+      "ans": 2,
+      "exp": "El fútbol tiene más de 4.000 millones de seguidores y es el deporte más popular del mundo."
+    },
+    "q1": {
+      "q": "El río más largo de América del Sur es el ___.",
+      "blank": "Amazonas",
+      "hints": [
+        "Empieza por A",
+        "Pasa por Brasil"
+      ],
+      "exp": "El Amazonas mide unos 6.400 km y desemboca en el Atlántico. Tiene el mayor caudal del mundo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales vertebrados o invertebrados?",
+      "cats": [
+        "Vertebrado",
+        "Invertebrado"
+      ],
+      "items": [
+        {
+          "n": "Pulpo",
+          "c": 1
+        },
+        {
+          "n": "Tiburón",
+          "c": 0
+        },
+        {
+          "n": "Langosta",
+          "c": 1
+        },
+        {
+          "n": "Cóndor",
+          "c": 0
+        },
+        {
+          "n": "Medusa",
+          "c": 1
+        },
+        {
+          "n": "Salamandra",
+          "c": 0
+        }
+      ],
+      "exp": "Vertebrados: Tiburón, Cóndor, Salamandra. Invertebrados: Pulpo, Langosta, Medusa."
+    }
+  },
+  "20260427": {
+    "q0": {
+      "q": "¿En qué país está el Gran Cañón del Colorado?",
+      "opts": [
+        "México",
+        "Canadá",
+        "EE.UU.",
+        "Argentina"
+      ],
+      "ans": 2,
+      "exp": "El Gran Cañón está en el estado de Arizona (EE.UU.) y mide 446 km de longitud."
+    },
+    "q1": {
+      "q": "El escritor de «Cien años de soledad» fue Gabriel García ___.",
+      "blank": "Márquez",
+      "hints": [
+        "Empieza por M",
+        "Nobel de Literatura 1982"
+      ],
+      "exp": "García Márquez publicó Cien años de soledad en 1967. Ganó el Nobel en 1982."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países con monarquía o república?",
+      "cats": [
+        "Monarquía",
+        "República"
+      ],
+      "items": [
+        {
+          "n": "Noruega",
+          "c": 0
+        },
+        {
+          "n": "Francia",
+          "c": 1
+        },
+        {
+          "n": "España",
+          "c": 0
+        },
+        {
+          "n": "Italia",
+          "c": 1
+        },
+        {
+          "n": "Japón",
+          "c": 0
+        },
+        {
+          "n": "Alemania",
+          "c": 1
+        }
+      ],
+      "exp": "Monarquías: Noruega, España, Japón. Repúblicas: Francia, Italia, Alemania."
+    }
+  },
+  "20260428": {
+    "q0": {
+      "q": "¿Qué científico formuló la ley de la gravitación universal?",
+      "opts": [
+        "Einstein",
+        "Galileo",
+        "Newton",
+        "Kepler"
+      ],
+      "ans": 2,
+      "exp": "Isaac Newton formuló la ley de la gravitación universal en 1687 en su obra Principia Mathematica."
+    },
+    "q1": {
+      "q": "La montaña más alta del mundo es el monte ___.",
+      "blank": "Everest",
+      "hints": [
+        "Empieza por E",
+        "En el Himalaya"
+      ],
+      "exp": "El Everest mide 8.849 metros y está situado en la frontera entre Nepal y China (Tíbet)."
+    },
+    "q2": {
+      "q": "Clasifica: ¿continente americano o africano?",
+      "cats": [
+        "América",
+        "África"
+      ],
+      "items": [
+        {
+          "n": "Colombia",
+          "c": 0
+        },
+        {
+          "n": "Camerún",
+          "c": 1
+        },
+        {
+          "n": "Bolivia",
+          "c": 0
+        },
+        {
+          "n": "Senegal",
+          "c": 1
+        },
+        {
+          "n": "Venezuela",
+          "c": 0
+        },
+        {
+          "n": "Tanzania",
+          "c": 1
+        }
+      ],
+      "exp": "América: Colombia, Bolivia, Venezuela. África: Camerún, Senegal, Tanzania."
+    }
+  },
+  "20260429": {
+    "q0": {
+      "q": "¿Cuántos colores tiene la bandera olímpica?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 1,
+      "exp": "La bandera olímpica tiene 5 anillos de colores: azul, amarillo, negro, verde y rojo sobre fondo blanco."
+    },
+    "q1": {
+      "q": "El inventor del teléfono fue Alexander Graham ___.",
+      "blank": "Bell",
+      "hints": [
+        "Empieza por B",
+        "Patente de 1876"
+      ],
+      "exp": "Alexander Graham Bell patentó el teléfono en 1876, aunque hay debate sobre si fue el primero en inventarlo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿planeta interior o exterior (respecto al cinturón de asteroides)?",
+      "cats": [
+        "Interior",
+        "Exterior"
+      ],
+      "items": [
+        {
+          "n": "Mercurio",
+          "c": 0
+        },
+        {
+          "n": "Júpiter",
+          "c": 1
+        },
+        {
+          "n": "Venus",
+          "c": 0
+        },
+        {
+          "n": "Saturno",
+          "c": 1
+        },
+        {
+          "n": "Marte",
+          "c": 0
+        },
+        {
+          "n": "Urano",
+          "c": 1
+        }
+      ],
+      "exp": "Interiores (cerca del Sol): Mercurio, Venus, Marte. Exteriores: Júpiter, Saturno, Urano."
+    }
+  },
+  "20260430": {
+    "q0": {
+      "q": "¿Cuál es el animal más rápido en tierra?",
+      "opts": [
+        "León",
+        "Guepardo",
+        "Caballo",
+        "Avestruz"
+      ],
+      "ans": 1,
+      "exp": "El guepardo alcanza hasta 120 km/h en carreras cortas, siendo el animal terrestre más veloz."
+    },
+    "q1": {
+      "q": "La famosa obra teatral «Hamlet» fue escrita por William ___.",
+      "blank": "Shakespeare",
+      "hints": [
+        "Empieza por S",
+        "Inglés del siglo XVI"
+      ],
+      "exp": "Shakespeare escribió Hamlet hacia 1600-1601. Es una de las tragedias más representadas de la historia."
+    },
+    "q2": {
+      "q": "Clasifica: ¿fenómeno natural o provocado por el ser humano?",
+      "cats": [
+        "Natural",
+        "Humano"
+      ],
+      "items": [
+        {
+          "n": "Terremoto",
+          "c": 0
+        },
+        {
+          "n": "Lluvia ácida",
+          "c": 1
+        },
+        {
+          "n": "Huracán",
+          "c": 0
+        },
+        {
+          "n": "Deforestación",
+          "c": 1
+        },
+        {
+          "n": "Tsunami",
+          "c": 0
+        },
+        {
+          "n": "Smog",
+          "c": 1
+        }
+      ],
+      "exp": "Naturales: Terremoto, Huracán, Tsunami. Provocados por humanos: Lluvia ácida, Deforestación, Smog."
+    }
+  },
+  "20260501": {
+    "q0": {
+      "q": "¿En qué año se fundó la empresa Apple?",
+      "opts": [
+        "1972",
+        "1974",
+        "1976",
+        "1980"
+      ],
+      "ans": 2,
+      "exp": "Apple fue fundada el 1 de abril de 1976 por Steve Jobs, Steve Wozniak y Ronald Wayne."
+    },
+    "q1": {
+      "q": "El lago más profundo del mundo es el lago ___.",
+      "blank": "Baikal",
+      "hints": [
+        "Empieza por B",
+        "En Siberia, Rusia"
+      ],
+      "exp": "El Baikal, en Siberia, alcanza los 1.642 metros de profundidad y contiene el 20% del agua dulce del mundo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿obras de arquitectura antigua o moderna?",
+      "cats": [
+        "Antigua",
+        "Moderna"
+      ],
+      "items": [
+        {
+          "n": "Partenón",
+          "c": 0
+        },
+        {
+          "n": "Ópera de Sídney",
+          "c": 1
+        },
+        {
+          "n": "Coliseo Romano",
+          "c": 0
+        },
+        {
+          "n": "Burj Khalifa",
+          "c": 1
+        },
+        {
+          "n": "Pirámides de Giza",
+          "c": 0
+        },
+        {
+          "n": "Torre Eiffel",
+          "c": 1
+        }
+      ],
+      "exp": "Antiguas: Partenón, Coliseo, Pirámides. Modernas: Ópera de Sídney, Burj Khalifa, Torre Eiffel."
+    }
+  },
+  "20260502": {
+    "q0": {
+      "q": "¿Cuál es la capital de Brasil?",
+      "opts": [
+        "Río de Janeiro",
+        "São Paulo",
+        "Salvador",
+        "Brasilia"
+      ],
+      "ans": 3,
+      "exp": "Brasilia es la capital de Brasil desde 1960. Fue construida de cero en medio del país."
+    },
+    "q1": {
+      "q": "El planeta conocido como el planeta rojo es ___.",
+      "blank": "Marte",
+      "hints": [
+        "Empieza por M",
+        "Cuarto planeta del sistema solar"
+      ],
+      "exp": "Marte tiene su característico color rojizo por el óxido de hierro (herrumbre) que cubre su superficie."
+    },
+    "q2": {
+      "q": "Clasifica: ¿océanos o mares?",
+      "cats": [
+        "Océano",
+        "Mar"
+      ],
+      "items": [
+        {
+          "n": "Mediterráneo",
+          "c": 1
+        },
+        {
+          "n": "Pacífico",
+          "c": 0
+        },
+        {
+          "n": "Caribe",
+          "c": 1
+        },
+        {
+          "n": "Índico",
+          "c": 0
+        },
+        {
+          "n": "Mar Rojo",
+          "c": 1
+        },
+        {
+          "n": "Atlántico",
+          "c": 0
+        }
+      ],
+      "exp": "Océanos: Pacífico, Índico, Atlántico. Mares: Mediterráneo, Caribe, Mar Rojo."
+    }
+  },
+  "20260503": {
+    "q0": {
+      "q": "¿Qué instrumento mide los terremotos?",
+      "opts": [
+        "Barómetro",
+        "Termómetro",
+        "Sismógrafo",
+        "Anemómetro"
+      ],
+      "ans": 2,
+      "exp": "El sismógrafo registra las ondas sísmicas producidas por los terremotos. Fue inventado en 132 d.C. en China."
+    },
+    "q1": {
+      "q": "El rey de España que expulsó a los judíos en 1492 fue Fernando de ___.",
+      "blank": "Aragón",
+      "hints": [
+        "Empieza por A",
+        "También Rey de Castilla con Isabel"
+      ],
+      "exp": "Fernando II de Aragón e Isabel I de Castilla firmaron el Edicto de Granada en 1492 expulsando a los judíos."
+    },
+    "q2": {
+      "q": "Clasifica: ¿compositores del Barroco o del Romanticismo?",
+      "cats": [
+        "Barroco",
+        "Romanticismo"
+      ],
+      "items": [
+        {
+          "n": "Bach",
+          "c": 0
+        },
+        {
+          "n": "Chopin",
+          "c": 1
+        },
+        {
+          "n": "Haendel",
+          "c": 0
+        },
+        {
+          "n": "Liszt",
+          "c": 1
+        },
+        {
+          "n": "Vivaldi",
+          "c": 0
+        },
+        {
+          "n": "Brahms",
+          "c": 1
+        }
+      ],
+      "exp": "Barroco: Bach, Haendel, Vivaldi. Romanticismo: Chopin, Liszt, Brahms."
+    }
+  },
+  "20260504": {
+    "q0": {
+      "q": "¿Cuántos jugadores componen un equipo de rugby?",
+      "opts": [
+        "11",
+        "13",
+        "15",
+        "17"
+      ],
+      "ans": 2,
+      "exp": "Un equipo de rugby union tiene 15 jugadores en cancha. El rugby league juega con 13."
+    },
+    "q1": {
+      "q": "El escritor de «El Quijote» nació en la ciudad de ___.",
+      "blank": "Alcalá",
+      "hints": [
+        "Empieza por A",
+        "Alcalá de Henares"
+      ],
+      "exp": "Miguel de Cervantes nació en Alcalá de Henares (Madrid) en 1547."
+    },
+    "q2": {
+      "q": "Clasifica: ¿huesos del cuerpo humano o músculos?",
+      "cats": [
+        "Hueso",
+        "Músculo"
+      ],
+      "items": [
+        {
+          "n": "Fémur",
+          "c": 0
+        },
+        {
+          "n": "Bíceps",
+          "c": 1
+        },
+        {
+          "n": "Tibia",
+          "c": 0
+        },
+        {
+          "n": "Cuádriceps",
+          "c": 1
+        },
+        {
+          "n": "Clavícula",
+          "c": 0
+        },
+        {
+          "n": "Deltoides",
+          "c": 1
+        }
+      ],
+      "exp": "Huesos: Fémur, Tibia, Clavícula. Músculos: Bíceps, Cuádriceps, Deltoides."
+    }
+  },
+  "20260505": {
+    "q0": {
+      "q": "¿Cuál es el río más largo del mundo?",
+      "opts": [
+        "Amazonas",
+        "Nilo",
+        "Misisipi",
+        "Yangtsé"
+      ],
+      "ans": 1,
+      "exp": "El Nilo mide aproximadamente 6.650 km y discurre por 11 países africanos."
+    },
+    "q1": {
+      "q": "El famoso pintor surrealista español Salvador ___ nació en Figueres.",
+      "blank": "Dalí",
+      "hints": [
+        "Empieza por D",
+        "Bigote icónico"
+      ],
+      "exp": "Salvador Dalí (1904-1989) fue uno de los máximos representantes del surrealismo, conocido por La persistencia de la memoria."
+    },
+    "q2": {
+      "q": "Clasifica: ¿energías renovables o no renovables?",
+      "cats": [
+        "Renovable",
+        "No renovable"
+      ],
+      "items": [
+        {
+          "n": "Solar",
+          "c": 0
+        },
+        {
+          "n": "Carbón",
+          "c": 1
+        },
+        {
+          "n": "Eólica",
+          "c": 0
+        },
+        {
+          "n": "Petróleo",
+          "c": 1
+        },
+        {
+          "n": "Hidroeléctrica",
+          "c": 0
+        },
+        {
+          "n": "Gas natural",
+          "c": 1
+        }
+      ],
+      "exp": "Renovables: Solar, Eólica, Hidroeléctrica. No renovables: Carbón, Petróleo, Gas natural."
+    }
+  },
+  "20260506": {
+    "q0": {
+      "q": "¿En qué ciudad se encuentra el Museo del Prado?",
+      "opts": [
+        "Barcelona",
+        "Sevilla",
+        "Madrid",
+        "Valencia"
+      ],
+      "ans": 2,
+      "exp": "El Museo del Prado, fundado en 1819, está en Madrid y es uno de los museos más importantes del mundo."
+    },
+    "q1": {
+      "q": "El elemento químico con símbolo Fe es el ___.",
+      "blank": "hierro",
+      "hints": [
+        "Empieza por H",
+        "Metal muy común"
+      ],
+      "exp": "Fe viene del latín 'ferrum'. El hierro es el elemento más abundante en la Tierra por masa."
+    },
+    "q2": {
+      "q": "Clasifica: ¿aves o mamíferos?",
+      "cats": [
+        "Ave",
+        "Mamífero"
+      ],
+      "items": [
+        {
+          "n": "Murciélago",
+          "c": 1
+        },
+        {
+          "n": "Pingüino",
+          "c": 0
+        },
+        {
+          "n": "Delfín",
+          "c": 1
+        },
+        {
+          "n": "Flamenco",
+          "c": 0
+        },
+        {
+          "n": "Ornitorrinco",
+          "c": 1
+        },
+        {
+          "n": "Tucán",
+          "c": 0
+        }
+      ],
+      "exp": "Aves: Pingüino, Flamenco, Tucán. Mamíferos: Murciélago, Delfín, Ornitorrinco."
+    }
+  },
+  "20260507": {
+    "q0": {
+      "q": "¿Cuántos gramos tiene un kilogramo?",
+      "opts": [
+        "10",
+        "100",
+        "1000",
+        "10000"
+      ],
+      "ans": 2,
+      "exp": "Un kilogramo equivale a 1.000 gramos. El prefijo 'kilo' siempre indica multiplicación por mil."
+    },
+    "q1": {
+      "q": "La ciudad italiana famosa por sus canales es ___.",
+      "blank": "Venecia",
+      "hints": [
+        "Empieza por V",
+        "Construida sobre el agua"
+      ],
+      "exp": "Venecia está construida sobre 118 pequeñas islas unidas por canales y más de 400 puentes."
+    },
+    "q2": {
+      "q": "Clasifica: ¿escritores del siglo XIX o del siglo XX?",
+      "cats": [
+        "Siglo XIX",
+        "Siglo XX"
+      ],
+      "items": [
+        {
+          "n": "Tolstói",
+          "c": 0
+        },
+        {
+          "n": "Kafka",
+          "c": 1
+        },
+        {
+          "n": "Dickens",
+          "c": 0
+        },
+        {
+          "n": "Hemingway",
+          "c": 1
+        },
+        {
+          "n": "Flaubert",
+          "c": 0
+        },
+        {
+          "n": "García Márquez",
+          "c": 1
+        }
+      ],
+      "exp": "S.XIX: Tolstói, Dickens, Flaubert. S.XX: Kafka, Hemingway, García Márquez."
+    }
+  },
+  "20260508": {
+    "q0": {
+      "q": "¿Qué país tiene la mayor extensión de selva amazónica?",
+      "opts": [
+        "Colombia",
+        "Perú",
+        "Venezuela",
+        "Brasil"
+      ],
+      "ans": 3,
+      "exp": "Brasil alberga aproximadamente el 60% de la selva amazónica, el mayor bosque tropical del mundo."
+    },
+    "q1": {
+      "q": "El proceso por el que las plantas fabrican su alimento se llama ___.",
+      "blank": "fotosíntesis",
+      "hints": [
+        "Empieza por F",
+        "Usa luz solar"
+      ],
+      "exp": "La fotosíntesis convierte CO₂ y agua en glucosa y oxígeno usando la energía de la luz solar."
+    },
+    "q2": {
+      "q": "Clasifica: ¿instrumentos de percusión o de viento?",
+      "cats": [
+        "Percusión",
+        "Viento"
+      ],
+      "items": [
+        {
+          "n": "Bombo",
+          "c": 0
+        },
+        {
+          "n": "Clarinete",
+          "c": 1
+        },
+        {
+          "n": "Xilófono",
+          "c": 0
+        },
+        {
+          "n": "Saxofón",
+          "c": 1
+        },
+        {
+          "n": "Maracas",
+          "c": 0
+        },
+        {
+          "n": "Fagot",
+          "c": 1
+        }
+      ],
+      "exp": "Percusión: Bombo, Xilófono, Maracas. Viento: Clarinete, Saxofón, Fagot."
+    }
+  },
+  "20260509": {
+    "q0": {
+      "q": "¿Cuántos lados tiene un pentágono?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 1,
+      "exp": "Un pentágono tiene 5 lados. La palabra viene del griego 'penta' (cinco) y 'gonia' (ángulo)."
+    },
+    "q1": {
+      "q": "El satélite natural de la Tierra se llama ___.",
+      "blank": "Luna",
+      "hints": [
+        "Empieza por L",
+        "Visible de noche"
+      ],
+      "exp": "La Luna es el único satélite natural de la Tierra. Se formó hace unos 4.500 millones de años."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capital o no capital de su país?",
+      "cats": [
+        "Capital",
+        "No es capital"
+      ],
+      "items": [
+        {
+          "n": "Buenos Aires",
+          "c": 0
+        },
+        {
+          "n": "Barcelona",
+          "c": 1
+        },
+        {
+          "n": "Ottawa",
+          "c": 0
+        },
+        {
+          "n": "Sídney",
+          "c": 1
+        },
+        {
+          "n": "Nairobi",
+          "c": 0
+        },
+        {
+          "n": "Milán",
+          "c": 1
+        }
+      ],
+      "exp": "Capitales: Buenos Aires, Ottawa, Nairobi. No capitales: Barcelona, Sídney, Milán."
+    }
+  },
+  "20260510": {
+    "q0": {
+      "q": "¿Qué país ganó más medallas de oro en los JJ.OO. de Tokyo 2020?",
+      "opts": [
+        "China",
+        "EE.UU.",
+        "Gran Bretaña",
+        "Rusia"
+      ],
+      "ans": 1,
+      "exp": "EE.UU. lideró el medallero de los JJ.OO. de Tokyo 2020 con 39 medallas de oro."
+    },
+    "q1": {
+      "q": "El escritor francés que escribió «Los Miserables» fue Victor ___.",
+      "blank": "Hugo",
+      "hints": [
+        "Empieza por H",
+        "Siglo XIX"
+      ],
+      "exp": "Victor Hugo publicó Los Miserables en 1862. También es autor de El jorobado de Notre-Dame."
+    },
+    "q2": {
+      "q": "Clasifica: ¿verduras o frutas?",
+      "cats": [
+        "Verdura",
+        "Fruta"
+      ],
+      "items": [
+        {
+          "n": "Tomate",
+          "c": 1
+        },
+        {
+          "n": "Lechuga",
+          "c": 0
+        },
+        {
+          "n": "Manzana",
+          "c": 1
+        },
+        {
+          "n": "Zanahoria",
+          "c": 0
+        },
+        {
+          "n": "Kiwi",
+          "c": 1
+        },
+        {
+          "n": "Espinaca",
+          "c": 0
+        }
+      ],
+      "exp": "Frutas (botánicamente): Tomate, Manzana, Kiwi. Verduras: Lechuga, Zanahoria, Espinaca."
+    }
+  },
+  "20260511": {
+    "q0": {
+      "q": "¿Cuál es el idioma más hablado de América del Sur?",
+      "opts": [
+        "Español",
+        "Inglés",
+        "Portugués",
+        "Quechua"
+      ],
+      "ans": 2,
+      "exp": "El portugués es el idioma más hablado en América del Sur gracias a Brasil, el país más poblado del continente."
+    },
+    "q1": {
+      "q": "La famosa estatua de la libertad se encuentra en la ciudad de Nueva ___.",
+      "blank": "York",
+      "hints": [
+        "Empieza por Y",
+        "Ciudad más poblada de EE.UU."
+      ],
+      "exp": "La Estatua de la Libertad fue un regalo de Francia a EE.UU., inaugurada en 1886 en Nueva York."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de América del Norte o del Sur?",
+      "cats": [
+        "América del Norte",
+        "América del Sur"
+      ],
+      "items": [
+        {
+          "n": "México",
+          "c": 0
+        },
+        {
+          "n": "Chile",
+          "c": 1
+        },
+        {
+          "n": "Cuba",
+          "c": 0
+        },
+        {
+          "n": "Perú",
+          "c": 1
+        },
+        {
+          "n": "Guatemala",
+          "c": 0
+        },
+        {
+          "n": "Bolivia",
+          "c": 1
+        }
+      ],
+      "exp": "Norte: México, Cuba, Guatemala. Sur: Chile, Perú, Bolivia."
+    }
+  },
+  "20260512": {
+    "q0": {
+      "q": "¿Cuántos segundos tiene un minuto?",
+      "opts": [
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "ans": 1,
+      "exp": "Un minuto tiene 60 segundos. Esta división del tiempo viene de los babilonios, que usaban el sistema sexagesimal."
+    },
+    "q1": {
+      "q": "El filósofo griego que fue maestro de Alejandro Magno fue ___.",
+      "blank": "Aristóteles",
+      "hints": [
+        "Empieza por A",
+        "Discípulo de Platón"
+      ],
+      "exp": "Aristóteles fue maestro de Alejandro Magno desde los 13 años del futuro conquistador."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capas internas de la Tierra o externas?",
+      "cats": [
+        "Interna",
+        "Externa"
+      ],
+      "items": [
+        {
+          "n": "Núcleo",
+          "c": 0
+        },
+        {
+          "n": "Corteza",
+          "c": 1
+        },
+        {
+          "n": "Manto",
+          "c": 0
+        },
+        {
+          "n": "Litosfera",
+          "c": 1
+        },
+        {
+          "n": "Núcleo externo",
+          "c": 0
+        },
+        {
+          "n": "Atmósfera",
+          "c": 1
+        }
+      ],
+      "exp": "Internas: Núcleo, Manto, Núcleo externo. Externas: Corteza, Litosfera, Atmósfera."
+    }
+  },
+  "20260513": {
+    "q0": {
+      "q": "¿En qué país está el Coliseo Romano?",
+      "opts": [
+        "Grecia",
+        "España",
+        "Italia",
+        "Francia"
+      ],
+      "ans": 2,
+      "exp": "El Coliseo está en Roma (Italia), fue inaugurado en el año 80 d.C. y tenía capacidad para 50.000 espectadores."
+    },
+    "q1": {
+      "q": "El proceso de transformación de una oruga en mariposa se llama ___.",
+      "blank": "metamorfosis",
+      "hints": [
+        "Empieza por M",
+        "Transformación radical"
+      ],
+      "exp": "La metamorfosis completa incluye 4 fases: huevo, larva (oruga), pupa (crisálida) e imago (mariposa adulta)."
+    },
+    "q2": {
+      "q": "Clasifica: ¿monedas europeas actuales?",
+      "cats": [
+        "Euro (€)",
+        "Otra moneda"
+      ],
+      "items": [
+        {
+          "n": "Polonia",
+          "c": 1
+        },
+        {
+          "n": "Alemania",
+          "c": 0
+        },
+        {
+          "n": "Suecia",
+          "c": 1
+        },
+        {
+          "n": "Francia",
+          "c": 0
+        },
+        {
+          "n": "Dinamarca",
+          "c": 1
+        },
+        {
+          "n": "España",
+          "c": 0
+        }
+      ],
+      "exp": "Con euro: Alemania, Francia, España. Con otra moneda: Polonia (zloty), Suecia (corona), Dinamarca (corona)."
+    }
+  },
+  "20260514": {
+    "q0": {
+      "q": "¿Cuál es el deporte más practicado en Estados Unidos?",
+      "opts": [
+        "Béisbol",
+        "Fútbol americano",
+        "Baloncesto",
+        "Hockey sobre hielo"
+      ],
+      "ans": 1,
+      "exp": "El fútbol americano es el deporte más seguido en EE.UU., con la Super Bowl como el evento deportivo más visto del mundo."
+    },
+    "q1": {
+      "q": "El científico que formuló la teoría de la relatividad fue Albert ___.",
+      "blank": "Einstein",
+      "hints": [
+        "Empieza por E",
+        "Nobel de Física 1921"
+      ],
+      "exp": "Albert Einstein publicó la teoría de la relatividad especial en 1905 y la general en 1915."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales de sangre fría o caliente?",
+      "cats": [
+        "Sangre fría",
+        "Sangre caliente"
+      ],
+      "items": [
+        {
+          "n": "Serpiente",
+          "c": 0
+        },
+        {
+          "n": "Lobo",
+          "c": 1
+        },
+        {
+          "n": "Tortuga",
+          "c": 0
+        },
+        {
+          "n": "Águila",
+          "c": 1
+        },
+        {
+          "n": "Rana",
+          "c": 0
+        },
+        {
+          "n": "Ballena",
+          "c": 1
+        }
+      ],
+      "exp": "Sangre fría (ectotérmos): Serpiente, Tortuga, Rana. Sangre caliente (endotérmos): Lobo, Águila, Ballena."
+    }
+  },
+  "20260515": {
+    "q0": {
+      "q": "¿Cuántos planetas hay en el sistema solar?",
+      "opts": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "ans": 1,
+      "exp": "Desde 2006, hay 8 planetas oficiales: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno. Plutón fue reclasificado."
+    },
+    "q1": {
+      "q": "El famoso arquitecto español que diseñó la Sagrada Familia fue Antoni ___.",
+      "blank": "Gaudí",
+      "hints": [
+        "Empieza por G",
+        "Modernismo catalán"
+      ],
+      "exp": "Antoni Gaudí (1852-1926) inició la Sagrada Familia en 1883. La obra sigue en construcción más de 140 años después."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de triángulo por sus lados?",
+      "cats": [
+        "Equilátero",
+        "Escaleno"
+      ],
+      "items": [
+        {
+          "n": "3 lados iguales",
+          "c": 0
+        },
+        {
+          "n": "3 lados distintos",
+          "c": 1
+        },
+        {
+          "n": "Todos los ángulos 60°",
+          "c": 0
+        },
+        {
+          "n": "Sin ángulos iguales",
+          "c": 1
+        },
+        {
+          "n": "Mayor simetría posible",
+          "c": 0
+        },
+        {
+          "n": "Menor simetría posible",
+          "c": 1
+        }
+      ],
+      "exp": "Equilátero: 3 lados iguales, ángulos de 60°, máxima simetría. Escaleno: todos distintos, sin ángulos iguales."
+    }
+  },
+  "20260516": {
+    "q0": {
+      "q": "¿Cuál es la capital de Japón?",
+      "opts": [
+        "Osaka",
+        "Kioto",
+        "Hiroshima",
+        "Tokio"
+      ],
+      "ans": 3,
+      "exp": "Tokio es la capital de Japón desde 1869 y la ciudad más poblada del mundo con más de 37 millones de habitantes en su área metropolitana."
+    },
+    "q1": {
+      "q": "El metal más caro del mundo es el ___.",
+      "blank": "rodio",
+      "hints": [
+        "Empieza por R",
+        "Familia del platino"
+      ],
+      "exp": "El rodio es el metal más caro del mundo, usado en catalizadores de automóviles y joyería. Es extremadamente escaso."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países con más de 100 millones de habitantes o menos?",
+      "cats": [
+        "Más de 100M",
+        "Menos de 100M"
+      ],
+      "items": [
+        {
+          "n": "Bangladesh",
+          "c": 0
+        },
+        {
+          "n": "España",
+          "c": 1
+        },
+        {
+          "n": "México",
+          "c": 0
+        },
+        {
+          "n": "Portugal",
+          "c": 1
+        },
+        {
+          "n": "Etiopía",
+          "c": 0
+        },
+        {
+          "n": "Suecia",
+          "c": 1
+        }
+      ],
+      "exp": "Más de 100M: Bangladesh (~170M), México (~130M), Etiopía (~125M). Menos: España, Portugal, Suecia."
+    }
+  },
+  "20260517": {
+    "q0": {
+      "q": "¿Qué vitamina produce el cuerpo con la luz solar?",
+      "opts": [
+        "Vitamina A",
+        "Vitamina B12",
+        "Vitamina C",
+        "Vitamina D"
+      ],
+      "ans": 3,
+      "exp": "La vitamina D se sintetiza en la piel al exponerse a la luz ultravioleta del sol. Es esencial para los huesos."
+    },
+    "q1": {
+      "q": "La ciudad más poblada de África es ___.",
+      "blank": "Lagos",
+      "hints": [
+        "Empieza por L",
+        "Nigeria"
+      ],
+      "exp": "Lagos (Nigeria) es la ciudad más poblada de África con más de 15 millones de habitantes. Es el mayor centro económico del continente."
+    },
+    "q2": {
+      "q": "Clasifica: ¿órganos del sistema digestivo o respiratorio?",
+      "cats": [
+        "Digestivo",
+        "Respiratorio"
+      ],
+      "items": [
+        {
+          "n": "Estómago",
+          "c": 0
+        },
+        {
+          "n": "Pulmón",
+          "c": 1
+        },
+        {
+          "n": "Intestino",
+          "c": 0
+        },
+        {
+          "n": "Tráquea",
+          "c": 1
+        },
+        {
+          "n": "Hígado",
+          "c": 0
+        },
+        {
+          "n": "Bronquios",
+          "c": 1
+        }
+      ],
+      "exp": "Digestivo: Estómago, Intestino, Hígado. Respiratorio: Pulmón, Tráquea, Bronquios."
+    }
+  },
+  "20260518": {
+    "q0": {
+      "q": "¿Cuál es el país con más UNESCO Patrimonio de la Humanidad?",
+      "opts": [
+        "Francia",
+        "China",
+        "Italia",
+        "España"
+      ],
+      "ans": 2,
+      "exp": "Italia lidera la lista de sitios Patrimonio de la Humanidad de la UNESCO con más de 58 sitios reconocidos."
+    },
+    "q1": {
+      "q": "El filósofo que escribió «El príncipe» fue Nicolás ___.",
+      "blank": "Maquiavelo",
+      "hints": [
+        "Empieza por M",
+        "Italiano del Renacimiento"
+      ],
+      "exp": "Nicolás Maquiavelo escribió El Príncipe en 1513. La obra es un tratado político sobre el arte de gobernar."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de la Unión Europea o no?",
+      "cats": [
+        "En la UE",
+        "Fuera de la UE"
+      ],
+      "items": [
+        {
+          "n": "Noruega",
+          "c": 1
+        },
+        {
+          "n": "Austria",
+          "c": 0
+        },
+        {
+          "n": "Suiza",
+          "c": 1
+        },
+        {
+          "n": "Bélgica",
+          "c": 0
+        },
+        {
+          "n": "Turquía",
+          "c": 1
+        },
+        {
+          "n": "Grecia",
+          "c": 0
+        }
+      ],
+      "exp": "En la UE: Austria, Bélgica, Grecia. Fuera: Noruega, Suiza, Turquía."
+    }
+  },
+  "20260519": {
+    "q0": {
+      "q": "¿Qué instrumento mide la presión atmosférica?",
+      "opts": [
+        "Termómetro",
+        "Higrómetro",
+        "Barómetro",
+        "Anemómetro"
+      ],
+      "ans": 2,
+      "exp": "El barómetro mide la presión atmosférica. Fue inventado por Evangelista Torricelli en 1643."
+    },
+    "q1": {
+      "q": "El autor de «Crimen y castigo» fue Fiódor ___.",
+      "blank": "Dostoievski",
+      "hints": [
+        "Empieza por D",
+        "Escritor ruso"
+      ],
+      "exp": "Dostoievski publicó Crimen y castigo en 1866. Es considerado uno de los mejores novelistas de todos los tiempos."
+    },
+    "q2": {
+      "q": "Clasifica: ¿sustancias ácidas o básicas?",
+      "cats": [
+        "Ácido",
+        "Base"
+      ],
+      "items": [
+        {
+          "n": "Vinagre",
+          "c": 0
+        },
+        {
+          "n": "Bicarbonato",
+          "c": 1
+        },
+        {
+          "n": "Limón",
+          "c": 0
+        },
+        {
+          "n": "Lejía",
+          "c": 1
+        },
+        {
+          "n": "Café",
+          "c": 0
+        },
+        {
+          "n": "Jabón",
+          "c": 1
+        }
+      ],
+      "exp": "Ácidos (pH<7): Vinagre, Limón, Café. Bases (pH>7): Bicarbonato, Lejía, Jabón."
+    }
+  },
+  "20260520": {
+    "q0": {
+      "q": "¿Cuántas cuerdas tiene una guitarra estándar?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 2,
+      "exp": "Una guitarra estándar tiene 6 cuerdas, afinadas habitualmente en Mi-La-Re-Sol-Si-Mi (de más grave a más aguda)."
+    },
+    "q1": {
+      "q": "El símbolo del euro es ___.",
+      "blank": "€",
+      "hints": [
+        "Símbolo monetario",
+        "Letra C con dos líneas",
+        "Moneda de la UE"
+      ],
+      "exp": "El símbolo € fue diseñado por el belga Alain Billiet y adoptado en 1999 con el lanzamiento del euro."
+    },
+    "q2": {
+      "q": "Clasifica: ¿inventores o científicos puros?",
+      "cats": [
+        "Inventor",
+        "Científico teórico"
+      ],
+      "items": [
+        {
+          "n": "Edison",
+          "c": 0
+        },
+        {
+          "n": "Einstein",
+          "c": 1
+        },
+        {
+          "n": "Bell",
+          "c": 0
+        },
+        {
+          "n": "Darwin",
+          "c": 1
+        },
+        {
+          "n": "Watt",
+          "c": 0
+        },
+        {
+          "n": "Newton",
+          "c": 1
+        }
+      ],
+      "exp": "Inventores: Edison, Bell, Watt. Científicos teóricos: Einstein, Darwin, Newton."
+    }
+  },
+  "20260521": {
+    "q0": {
+      "q": "¿En qué año se fundó Google?",
+      "opts": [
+        "1994",
+        "1996",
+        "1998",
+        "2000"
+      ],
+      "ans": 2,
+      "exp": "Google fue fundado el 4 de septiembre de 1998 por Larry Page y Sergey Brin, cuando eran estudiantes en Stanford."
+    },
+    "q1": {
+      "q": "La capital de Canadá es ___.",
+      "blank": "Ottawa",
+      "hints": [
+        "Empieza por O",
+        "No es Toronto"
+      ],
+      "exp": "Ottawa es la capital de Canadá desde 1857. Muchos creen que es Toronto o Montreal, pero es Ottawa."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales con veneno o sin veneno?",
+      "cats": [
+        "Venenoso",
+        "No venenoso"
+      ],
+      "items": [
+        {
+          "n": "Cobra",
+          "c": 0
+        },
+        {
+          "n": "Conejo",
+          "c": 1
+        },
+        {
+          "n": "Escorpión",
+          "c": 0
+        },
+        {
+          "n": "Paloma",
+          "c": 1
+        },
+        {
+          "n": "Medusa",
+          "c": 0
+        },
+        {
+          "n": "Avestruz",
+          "c": 1
+        }
+      ],
+      "exp": "Venenosos: Cobra, Escorpión, Medusa. No venenosos: Conejo, Paloma, Avestruz."
+    }
+  },
+  "20260522": {
+    "q0": {
+      "q": "¿Cuántas caras tiene un cubo?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "ans": 2,
+      "exp": "Un cubo tiene 6 caras, todas ellas cuadradas e iguales. También tiene 12 aristas y 8 vértices."
+    },
+    "q1": {
+      "q": "El libro más vendido de la historia (después de la Biblia) es «Don ___».",
+      "blank": "Quijote",
+      "hints": [
+        "Empieza por Q",
+        "Cervantes"
+      ],
+      "exp": "Don Quijote de la Mancha, de Cervantes, es considerado el segundo libro más vendido de la historia con más de 500 millones de ejemplares."
+    },
+    "q2": {
+      "q": "Ordena estas montañas de mayor a menor altitud:",
+      "type": "order",
+      "posLabels": [
+        "1ª (más alta)",
+        "2ª",
+        "3ª",
+        "4ª",
+        "5ª"
+      ],
+      "items": [
+        {
+          "n": "Everest",
+          "pos": 0
+        },
+        {
+          "n": "K2",
+          "pos": 1
+        },
+        {
+          "n": "Kangchenjunga",
+          "pos": 2
+        },
+        {
+          "n": "Lhotse",
+          "pos": 3
+        },
+        {
+          "n": "Makalu",
+          "pos": 4
+        }
+      ],
+      "exp": "Las 5 cimas más altas: Everest (8.849m) · K2 (8.611m) · Kangchenjunga (8.586m) · Lhotse (8.516m) · Makalu (8.485m). Todas en el Himalaya/Karakórum."
+    }
+  },
+  "20260523": {
+    "q0": {
+      "q": "¿Cuál es el color que resulta de mezclar azul y amarillo?",
+      "opts": [
+        "Naranja",
+        "Morado",
+        "Verde",
+        "Marrón"
+      ],
+      "ans": 2,
+      "exp": "La mezcla de azul y amarillo produce verde. Es uno de los colores secundarios en el modelo de color pigmento (RYB)."
+    },
+    "q1": {
+      "q": "El continente más frío del mundo es la ___.",
+      "blank": "Antártida",
+      "hints": [
+        "Empieza por A",
+        "Polo Sur"
+      ],
+      "exp": "La Antártida es el continente más frío, seco y ventoso del mundo. Las temperaturas pueden bajar hasta -89°C."
+    },
+    "q2": {
+      "q": "Clasifica: ¿disciplinas olímpicas de atletismo o natación?",
+      "cats": [
+        "Atletismo",
+        "Natación"
+      ],
+      "items": [
+        {
+          "n": "100m lisos",
+          "c": 0
+        },
+        {
+          "n": "Mariposa",
+          "c": 1
+        },
+        {
+          "n": "Maratón",
+          "c": 0
+        },
+        {
+          "n": "Braza",
+          "c": 1
+        },
+        {
+          "n": "Salto de longitud",
+          "c": 0
+        },
+        {
+          "n": "Espalda",
+          "c": 1
+        }
+      ],
+      "exp": "Atletismo: 100m lisos, Maratón, Salto de longitud. Natación: Mariposa, Braza, Espalda."
+    }
+  },
+  "20260524": {
+    "q0": {
+      "q": "¿En qué ciudad se celebró la Exposición Universal de 1992?",
+      "opts": [
+        "Madrid",
+        "Valencia",
+        "Sevilla",
+        "Barcelona"
+      ],
+      "ans": 2,
+      "exp": "La Expo'92 se celebró en Sevilla del 20 de abril al 12 de octubre de 1992, con el tema 'La Era de los Descubrimientos'."
+    },
+    "q1": {
+      "q": "La obra más famosa de Frida Kahlo es «Las dos ___».",
+      "blank": "Fridas",
+      "hints": [
+        "Empieza por F",
+        "Autorretrato doble"
+      ],
+      "exp": "Las dos Fridas (1939) es el cuadro más conocido de Frida Kahlo, que representa sus dos herencias culturales: española e indígena."
+    },
+    "q2": {
+      "q": "Clasifica: ¿proteínas o hidratos de carbono?",
+      "cats": [
+        "Proteína",
+        "Hidrato de carbono"
+      ],
+      "items": [
+        {
+          "n": "Pasta",
+          "c": 1
+        },
+        {
+          "n": "Pollo",
+          "c": 0
+        },
+        {
+          "n": "Arroz",
+          "c": 1
+        },
+        {
+          "n": "Huevo",
+          "c": 0
+        },
+        {
+          "n": "Pan",
+          "c": 1
+        },
+        {
+          "n": "Atún",
+          "c": 0
+        }
+      ],
+      "exp": "Proteínas: Pollo, Huevo, Atún. Hidratos: Pasta, Arroz, Pan."
+    }
+  },
+  "20260525": {
+    "q0": {
+      "q": "¿Qué país tiene el mayor número de hablantes de español?",
+      "opts": [
+        "España",
+        "Colombia",
+        "Argentina",
+        "México"
+      ],
+      "ans": 3,
+      "exp": "México es el país con más hablantes de español del mundo, con más de 130 millones de hispanohablantes nativos."
+    },
+    "q1": {
+      "q": "El instrumento de cuerda pulsada más antiguo del mundo es el ___.",
+      "blank": "arpa",
+      "hints": [
+        "Empieza por A",
+        "Forma triangular"
+      ],
+      "exp": "El arpa tiene más de 5.000 años de antigüedad. Los primeros arpa se encontraron en tumbas egipcias y sumerias."
+    },
+    "q2": {
+      "q": "Clasifica: ¿novelas o obras de teatro?",
+      "cats": [
+        "Novela",
+        "Obra de teatro"
+      ],
+      "items": [
+        {
+          "n": "Hamlet",
+          "c": 1
+        },
+        {
+          "n": "Don Quijote",
+          "c": 0
+        },
+        {
+          "n": "La Celestina",
+          "c": 1
+        },
+        {
+          "n": "Madame Bovary",
+          "c": 0
+        },
+        {
+          "n": "Bodas de sangre",
+          "c": 1
+        },
+        {
+          "n": "Ulises",
+          "c": 0
+        }
+      ],
+      "exp": "Novelas: Don Quijote, Madame Bovary, Ulises. Teatro: Hamlet, La Celestina, Bodas de sangre."
+    }
+  },
+  "20260526": {
+    "q0": {
+      "q": "¿Cuántos dientes tiene un adulto humano (sin muelas del juicio)?",
+      "opts": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "ans": 0,
+      "exp": "Un adulto sin muelas del juicio tiene 28 dientes. Con las 4 muelas del juicio son 32."
+    },
+    "q1": {
+      "q": "El creador de la teoría de la evolución fue Charles ___.",
+      "blank": "Darwin",
+      "hints": [
+        "Empieza por D",
+        "Viaje en el Beagle"
+      ],
+      "exp": "Charles Darwin publicó 'El origen de las especies' en 1859, tras su famoso viaje en el HMS Beagle."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países sin salida al mar o con costa?",
+      "cats": [
+        "Sin salida al mar",
+        "Con costa"
+      ],
+      "items": [
+        {
+          "n": "Bolivia",
+          "c": 0
+        },
+        {
+          "n": "Chile",
+          "c": 1
+        },
+        {
+          "n": "Paraguay",
+          "c": 0
+        },
+        {
+          "n": "Ecuador",
+          "c": 1
+        },
+        {
+          "n": "Suiza",
+          "c": 0
+        },
+        {
+          "n": "Portugal",
+          "c": 1
+        }
+      ],
+      "exp": "Sin salida al mar: Bolivia, Paraguay, Suiza. Con costa: Chile, Ecuador, Portugal."
+    }
+  },
+  "20260527": {
+    "q0": {
+      "q": "¿Cuál es el país más pequeño de América del Sur?",
+      "opts": [
+        "Uruguay",
+        "Guyana",
+        "Surinam",
+        "Paraguay"
+      ],
+      "ans": 2,
+      "exp": "Surinam es el país más pequeño de América del Sur, con 163.820 km². Fue antigua colonia holandesa."
+    },
+    "q1": {
+      "q": "La fórmula química del dióxido de carbono es ___.",
+      "blank": "CO2",
+      "hints": [
+        "Empieza por C",
+        "Gas efecto invernadero"
+      ],
+      "exp": "El CO₂ (dióxido de carbono) es un gas de efecto invernadero compuesto por un átomo de carbono y dos de oxígeno."
+    },
+    "q2": {
+      "q": "Clasifica: ¿figuras geométricas planas o sólidas?",
+      "cats": [
+        "Plana (2D)",
+        "Sólida (3D)"
+      ],
+      "items": [
+        {
+          "n": "Cubo",
+          "c": 1
+        },
+        {
+          "n": "Círculo",
+          "c": 0
+        },
+        {
+          "n": "Esfera",
+          "c": 1
+        },
+        {
+          "n": "Triángulo",
+          "c": 0
+        },
+        {
+          "n": "Cilindro",
+          "c": 1
+        },
+        {
+          "n": "Rombo",
+          "c": 0
+        }
+      ],
+      "exp": "Planas (2D): Círculo, Triángulo, Rombo. Sólidas (3D): Cubo, Esfera, Cilindro."
+    }
+  },
+  "20260528": {
+    "q0": {
+      "q": "¿Cuántas horas hay en una semana?",
+      "opts": [
+        "120",
+        "148",
+        "168",
+        "196"
+      ],
+      "ans": 2,
+      "exp": "Una semana tiene 7 días × 24 horas = 168 horas."
+    },
+    "q1": {
+      "q": "El nombre del cometa más famoso que pasa cerca de la Tierra cada 76 años es el cometa ___.",
+      "blank": "Halley",
+      "hints": [
+        "Empieza por H",
+        "Visto en 1986"
+      ],
+      "exp": "El cometa Halley recibe su nombre del astrónomo Edmond Halley. Su próxima visita será en 2061."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales de países latinoamericanos?",
+      "cats": [
+        "Sí, es capital",
+        "No es capital"
+      ],
+      "items": [
+        {
+          "n": "Lima",
+          "c": 0
+        },
+        {
+          "n": "Medellín",
+          "c": 1
+        },
+        {
+          "n": "Bogotá",
+          "c": 0
+        },
+        {
+          "n": "Guadalajara",
+          "c": 1
+        },
+        {
+          "n": "Santiago",
+          "c": 0
+        },
+        {
+          "n": "Cartagena",
+          "c": 1
+        }
+      ],
+      "exp": "Capitales: Lima (Perú), Bogotá (Colombia), Santiago (Chile). No: Medellín, Guadalajara, Cartagena."
+    }
+  },
+  "20260529": {
+    "q0": {
+      "q": "¿Cuál es la montaña más alta de Europa (sin contar el Cáucaso)?",
+      "opts": [
+        "Mont Blanc",
+        "Monte Rosa",
+        "Matterhorn",
+        "Gran Paradiso"
+      ],
+      "ans": 0,
+      "exp": "El Mont Blanc (4.808 m) en los Alpes, en la frontera franco-italiana, es el pico más alto de Europa occidental."
+    },
+    "q1": {
+      "q": "La autora de «Orgullo y prejuicio» fue Jane ___.",
+      "blank": "Austen",
+      "hints": [
+        "Empieza por A",
+        "Escritora inglesa"
+      ],
+      "exp": "Jane Austen publicó Orgullo y Prejuicio en 1813. Es una de las novelas más leídas de la literatura inglesa."
+    },
+    "q2": {
+      "q": "Clasifica: ¿fenómenos astronómicos?",
+      "cats": [
+        "Ocurre en el Sol",
+        "Ocurre en la Tierra"
+      ],
+      "items": [
+        {
+          "n": "Eclipse solar",
+          "c": 1
+        },
+        {
+          "n": "Erupción solar",
+          "c": 0
+        },
+        {
+          "n": "Aurora boreal",
+          "c": 1
+        },
+        {
+          "n": "Mancha solar",
+          "c": 0
+        },
+        {
+          "n": "Marea",
+          "c": 1
+        },
+        {
+          "n": "Prominencia solar",
+          "c": 0
+        }
+      ],
+      "exp": "En el Sol: Erupción solar, Mancha solar, Prominencia solar. En la Tierra: Eclipse solar (visto), Aurora boreal, Marea."
+    }
+  },
+  "20260530": {
+    "q0": {
+      "q": "¿De qué material está hecha la punta de los lápices?",
+      "opts": [
+        "Plomo",
+        "Grafito",
+        "Carbón",
+        "Silicio"
+      ],
+      "ans": 1,
+      "exp": "La mina de los lápices es grafito (una forma de carbono), no plomo. Este error viene de cuando se llamaba 'plombagina'."
+    },
+    "q1": {
+      "q": "El país que más petróleo produce en el mundo es ___.",
+      "blank": "Arabia",
+      "hints": [
+        "Empieza por A",
+        "Arabia Saudí"
+      ],
+      "exp": "Arabia Saudí es el mayor exportador de petróleo del mundo y miembro clave de la OPEP."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de Asia oriental o sudeste asiático?",
+      "cats": [
+        "Asia oriental",
+        "Sudeste asiático"
+      ],
+      "items": [
+        {
+          "n": "Japón",
+          "c": 0
+        },
+        {
+          "n": "Tailandia",
+          "c": 1
+        },
+        {
+          "n": "China",
+          "c": 0
+        },
+        {
+          "n": "Vietnam",
+          "c": 1
+        },
+        {
+          "n": "Corea del Sur",
+          "c": 0
+        },
+        {
+          "n": "Indonesia",
+          "c": 1
+        }
+      ],
+      "exp": "Asia oriental: Japón, China, Corea del Sur. Sudeste asiático: Tailandia, Vietnam, Indonesia."
+    }
+  },
+  "20260531": {
+    "q0": {
+      "q": "¿Cuántos metros mide una piscina olímpica?",
+      "opts": [
+        "25",
+        "40",
+        "50",
+        "100"
+      ],
+      "ans": 2,
+      "exp": "Una piscina olímpica mide 50 metros de largo, 25 de ancho y tiene 8 carriles de 2,5 metros cada uno."
+    },
+    "q1": {
+      "q": "El personaje bíblico que construyó un arca para sobrevivir el diluvio fue ___.",
+      "blank": "Noé",
+      "hints": [
+        "Empieza por N",
+        "Salvó a los animales"
+      ],
+      "exp": "Según el Génesis, Noé construyó un arca para sobrevivir el diluvio universal y salvar a su familia y una pareja de cada animal."
+    },
+    "q2": {
+      "q": "Clasifica: ¿palabras de origen griego o latino?",
+      "cats": [
+        "Origen griego",
+        "Origen latino"
+      ],
+      "items": [
+        {
+          "n": "Filosofía",
+          "c": 0
+        },
+        {
+          "n": "Acuario",
+          "c": 1
+        },
+        {
+          "n": "Democracia",
+          "c": 0
+        },
+        {
+          "n": "Lunar",
+          "c": 1
+        },
+        {
+          "n": "Geografía",
+          "c": 0
+        },
+        {
+          "n": "Solar",
+          "c": 1
+        }
+      ],
+      "exp": "Griego: Filosofía (philos+sophia), Democracia (demos+kratos), Geografía (geo+graphia). Latino: Acuario, Lunar, Solar."
+    }
+  },
+  "20260601": {
+    "q0": {
+      "q": "¿En qué ciudad se encuentra el Big Ben?",
+      "opts": [
+        "Edimburgo",
+        "Dublín",
+        "Manchester",
+        "Londres"
+      ],
+      "ans": 3,
+      "exp": "El Big Ben es el apodo de la campana principal del reloj del Palacio de Westminster en Londres, Reino Unido."
+    },
+    "q1": {
+      "q": "El símbolo del oro en la tabla periódica es ___.",
+      "blank": "Au",
+      "hints": [
+        "Empieza por A",
+        "Del latín aurum"
+      ],
+      "exp": "El símbolo Au viene del latín 'aurum', que significa oro. El oro tiene número atómico 79."
+    },
+    "q2": {
+      "q": "Clasifica: ¿mares o golfos?",
+      "cats": [
+        "Mar",
+        "Golfo"
+      ],
+      "items": [
+        {
+          "n": "Pérsico",
+          "c": 1
+        },
+        {
+          "n": "Mediterráneo",
+          "c": 0
+        },
+        {
+          "n": "México",
+          "c": 1
+        },
+        {
+          "n": "Báltico",
+          "c": 0
+        },
+        {
+          "n": "Bengala",
+          "c": 1
+        },
+        {
+          "n": "Caribe",
+          "c": 0
+        }
+      ],
+      "exp": "Mares: Mediterráneo, Báltico, Caribe. Golfos: Pérsico, México, Bengala."
+    }
+  },
+  "20260602": {
+    "q0": {
+      "q": "¿Cuántos meses tiene el año?",
+      "opts": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "ans": 2,
+      "exp": "El calendario gregoriano, usado mundialmente, tiene 12 meses. Fue introducido por el Papa Gregorio XIII en 1582."
+    },
+    "q1": {
+      "q": "El presidente de EE.UU. que abolió la esclavitud fue Abraham ___.",
+      "blank": "Lincoln",
+      "hints": [
+        "Empieza por L",
+        "16º presidente"
+      ],
+      "exp": "Abraham Lincoln firmó la Proclamación de Emancipación en 1863 durante la Guerra de Secesión. Fue asesinado en 1865."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de rocas?",
+      "cats": [
+        "Roca ígnea",
+        "Roca sedimentaria"
+      ],
+      "items": [
+        {
+          "n": "Granito",
+          "c": 0
+        },
+        {
+          "n": "Caliza",
+          "c": 1
+        },
+        {
+          "n": "Basalto",
+          "c": 0
+        },
+        {
+          "n": "Arenisca",
+          "c": 1
+        },
+        {
+          "n": "Obsidiana",
+          "c": 0
+        },
+        {
+          "n": "Conglomerado",
+          "c": 1
+        }
+      ],
+      "exp": "Ígneas (volcánicas): Granito, Basalto, Obsidiana. Sedimentarias: Caliza, Arenisca, Conglomerado."
+    }
+  },
+  "20260603": {
+    "q0": {
+      "q": "¿Cuál es el metal líquido a temperatura ambiente?",
+      "opts": [
+        "Plomo",
+        "Mercurio",
+        "Galio",
+        "Estaño"
+      ],
+      "ans": 1,
+      "exp": "El mercurio (Hg) es el único metal que es líquido a temperatura ambiente (25°C). Es muy tóxico."
+    },
+    "q1": {
+      "q": "La dance macabre pintada por Holbein es conocida como «La danza de la ___».",
+      "blank": "muerte",
+      "hints": [
+        "Empieza por M",
+        "Tema medieval"
+      ],
+      "exp": "La danza de la muerte (Danza Macabra) es un tema artístico medieval que representa a la Muerte danzando con personas de todos los estamentos."
+    },
+    "q2": {
+      "q": "Clasifica: ¿continentes con mayor superficie o menor?",
+      "cats": [
+        "Top 3 más grandes",
+        "Top 3 más pequeños"
+      ],
+      "items": [
+        {
+          "n": "Asia",
+          "c": 0
+        },
+        {
+          "n": "Europa",
+          "c": 1
+        },
+        {
+          "n": "América",
+          "c": 0
+        },
+        {
+          "n": "Oceanía",
+          "c": 1
+        },
+        {
+          "n": "África",
+          "c": 0
+        },
+        {
+          "n": "Antártida",
+          "c": 1
+        }
+      ],
+      "exp": "Top 3 más grandes: Asia, América, África. Top 3 más pequeños (aprox.): Europa, Oceanía, Antártida."
+    }
+  },
+  "20260604": {
+    "q0": {
+      "q": "¿Qué país organizó el Mundial de Fútbol de 2022?",
+      "opts": [
+        "Arabia Saudí",
+        "Emiratos Árabes",
+        "Bahréin",
+        "Catar"
+      ],
+      "ans": 3,
+      "exp": "Catar organizó el Mundial de Fútbol 2022, el primero celebrado en Oriente Medio y el primero en noviembre-diciembre."
+    },
+    "q1": {
+      "q": "El escritor irlandés autor de «Ulises» fue James ___.",
+      "blank": "Joyce",
+      "hints": [
+        "Empieza por J",
+        "Modernismo literario"
+      ],
+      "exp": "James Joyce publicó Ulises en 1922. Es considerada una de las novelas más importantes del siglo XX."
+    },
+    "q2": {
+      "q": "Clasifica: ¿sentidos del ser humano?",
+      "cats": [
+        "Sentido principal",
+        "No es un sentido principal"
+      ],
+      "items": [
+        {
+          "n": "Vista",
+          "c": 0
+        },
+        {
+          "n": "Intuición",
+          "c": 1
+        },
+        {
+          "n": "Olfato",
+          "c": 0
+        },
+        {
+          "n": "Percepción extrasensorial",
+          "c": 1
+        },
+        {
+          "n": "Gusto",
+          "c": 0
+        },
+        {
+          "n": "Telepatía",
+          "c": 1
+        }
+      ],
+      "exp": "Los 5 sentidos: Vista, Olfato, Gusto (y también Oído y Tacto). Intuición, PES y telepatía no son sentidos."
+    }
+  },
+  "20260605": {
+    "q0": {
+      "q": "¿Cuántas notas musicales hay en la escala diatónica?",
+      "opts": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "ans": 2,
+      "exp": "La escala diatónica tiene 7 notas: Do, Re, Mi, Fa, Sol, La, Si. La octava es la repetición del Do en otra frecuencia."
+    },
+    "q1": {
+      "q": "El río que atraviesa París se llama ___.",
+      "blank": "Sena",
+      "hints": [
+        "Empieza por S",
+        "Francia"
+      ],
+      "exp": "El río Sena atraviesa París durante 13 km dentro de la ciudad y desemboca en el Canal de la Mancha."
+    },
+    "q2": {
+      "q": "Clasifica: ¿disciplinas de las Humanidades o Ciencias?",
+      "cats": [
+        "Humanidades",
+        "Ciencias"
+      ],
+      "items": [
+        {
+          "n": "Historia",
+          "c": 0
+        },
+        {
+          "n": "Química",
+          "c": 1
+        },
+        {
+          "n": "Filosofía",
+          "c": 0
+        },
+        {
+          "n": "Biología",
+          "c": 1
+        },
+        {
+          "n": "Literatura",
+          "c": 0
+        },
+        {
+          "n": "Física",
+          "c": 1
+        }
+      ],
+      "exp": "Humanidades: Historia, Filosofía, Literatura. Ciencias: Química, Biología, Física."
+    }
+  },
+  "20260606": {
+    "q0": {
+      "q": "¿En qué país se inventó la imprenta de tipos móviles?",
+      "opts": [
+        "China",
+        "Italia",
+        "Alemania",
+        "Países Bajos"
+      ],
+      "ans": 2,
+      "exp": "Johannes Gutenberg inventó la imprenta de tipos móviles en Alemania hacia 1440, revolucionando la difusión del conocimiento."
+    },
+    "q1": {
+      "q": "La enfermedad del escorbuto se debe a la falta de vitamina ___.",
+      "blank": "C",
+      "hints": [
+        "Vitamina _",
+        "1 letra",
+        "En cítricos"
+      ],
+      "exp": "El escorbuto es causado por deficiencia de vitamina C (ácido ascórbico). Fue muy común entre los marineros."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países que fueron potencias coloniales o colonizados?",
+      "cats": [
+        "Potencia colonial",
+        "País colonizado"
+      ],
+      "items": [
+        {
+          "n": "Portugal",
+          "c": 0
+        },
+        {
+          "n": "India",
+          "c": 1
+        },
+        {
+          "n": "Países Bajos",
+          "c": 0
+        },
+        {
+          "n": "Nigeria",
+          "c": 1
+        },
+        {
+          "n": "Bélgica",
+          "c": 0
+        },
+        {
+          "n": "Vietnam",
+          "c": 1
+        }
+      ],
+      "exp": "Potencias: Portugal, Países Bajos, Bélgica. Colonizados: India, Nigeria, Vietnam."
+    }
+  },
+  "20260607": {
+    "q0": {
+      "q": "¿Cuál es el elemento más abundante en el universo?",
+      "opts": [
+        "Oxígeno",
+        "Helio",
+        "Carbono",
+        "Hidrógeno"
+      ],
+      "ans": 3,
+      "exp": "El hidrógeno representa aproximadamente el 75% de la masa del universo observable. Es el elemento más simple y el primero de la tabla periódica."
+    },
+    "q1": {
+      "q": "El autor del «Fausto» fue Johann Wolfgang von ___.",
+      "blank": "Goethe",
+      "hints": [
+        "Empieza por G",
+        "Escritor alemán"
+      ],
+      "exp": "Goethe escribió el Fausto en dos partes: la primera en 1808 y la segunda en 1832, año de su muerte."
+    },
+    "q2": {
+      "q": "Clasifica: ¿partes del ojo o del oído?",
+      "cats": [
+        "Ojo",
+        "Oído"
+      ],
+      "items": [
+        {
+          "n": "Córnea",
+          "c": 0
+        },
+        {
+          "n": "Cóclea",
+          "c": 1
+        },
+        {
+          "n": "Retina",
+          "c": 0
+        },
+        {
+          "n": "Tímpano",
+          "c": 1
+        },
+        {
+          "n": "Iris",
+          "c": 0
+        },
+        {
+          "n": "Estribo",
+          "c": 1
+        }
+      ],
+      "exp": "Ojo: Córnea, Retina, Iris. Oído: Cóclea, Tímpano, Estribo."
+    }
+  },
+  "20260608": {
+    "q0": {
+      "q": "¿Cuántos ceros tiene un millón?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 2,
+      "exp": "Un millón tiene 6 ceros: 1.000.000. La palabra 'millón' viene del italiano 'milione' (mil grande)."
+    },
+    "q1": {
+      "q": "La corriente oceánica cálida que modera el clima de Europa se llama ___.",
+      "blank": "Golfo",
+      "hints": [
+        "Empieza por G",
+        "Corriente del..."
+      ],
+      "exp": "La Corriente del Golfo transporta aguas cálidas del Golfo de México al norte del Atlántico, moderando el clima europeo."
+    },
+    "q2": {
+      "q": "Ordena estos idiomas de más a menos hablantes nativos en el mundo:",
+      "type": "order",
+      "posLabels": [
+        "1º (más hablado)",
+        "2º",
+        "3º",
+        "4º",
+        "5º"
+      ],
+      "items": [
+        {
+          "n": "Chino mandarín",
+          "pos": 0
+        },
+        {
+          "n": "Español",
+          "pos": 1
+        },
+        {
+          "n": "Inglés",
+          "pos": 2
+        },
+        {
+          "n": "Hindi",
+          "pos": 3
+        },
+        {
+          "n": "Árabe",
+          "pos": 4
+        }
+      ],
+      "exp": "Por hablantes nativos: 1º Chino mandarín (~920M) · 2º Español (~475M) · 3º Inglés (~373M) · 4º Hindi (~344M) · 5º Árabe (~315M). El inglés lidera como lengua total incluyendo no nativos."
+    }
+  },
+  "20260609": {
+    "q0": {
+      "q": "¿Qué ciencia estudia los hongos?",
+      "opts": [
+        "Botánica",
+        "Micología",
+        "Entomología",
+        "Virología"
+      ],
+      "ans": 1,
+      "exp": "La micología es la rama de la biología que estudia los hongos. Viene del griego 'mykes' (hongo)."
+    },
+    "q1": {
+      "q": "El escritor de «La metamorfosis» fue Franz ___.",
+      "blank": "Kafka",
+      "hints": [
+        "Empieza por K",
+        "Checo de lengua alemana"
+      ],
+      "exp": "Franz Kafka publicó La metamorfosis en 1915. La historia de Gregor Samsa transformado en insecto es un clásico del absurdo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de nube?",
+      "cats": [
+        "Nube baja",
+        "Nube alta"
+      ],
+      "items": [
+        {
+          "n": "Cúmulus",
+          "c": 0
+        },
+        {
+          "n": "Cirrus",
+          "c": 1
+        },
+        {
+          "n": "Estratus",
+          "c": 0
+        },
+        {
+          "n": "Cirrostratus",
+          "c": 1
+        },
+        {
+          "n": "Niebla",
+          "c": 0
+        },
+        {
+          "n": "Cirrocúmulus",
+          "c": 1
+        }
+      ],
+      "exp": "Nubes bajas: Cúmulus, Estratus, Niebla. Nubes altas (>6km): Cirrus, Cirrostratus, Cirrocúmulus."
+    }
+  },
+  "20260610": {
+    "q0": {
+      "q": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+      "opts": [
+        "Falange",
+        "Estribo",
+        "Yunque",
+        "Martillo"
+      ],
+      "ans": 1,
+      "exp": "El estribo, en el oído medio, mide apenas 3mm y es el hueso más pequeño del cuerpo humano. Junto al martillo y el yunque transmite el sonido."
+    },
+    "q1": {
+      "q": "La primera mujer en ganar el Nobel fue Marie ___.",
+      "blank": "Curie",
+      "hints": [
+        "Empieza por C",
+        "Física y química"
+      ],
+      "exp": "Marie Curie ganó el Nobel de Física en 1903 y el de Química en 1911, siendo la única persona en recibir dos Nobel en ciencias diferentes."
+    },
+    "q2": {
+      "q": "Clasifica: ¿obras de Velázquez o de Goya?",
+      "cats": [
+        "Velázquez",
+        "Goya"
+      ],
+      "items": [
+        {
+          "n": "Las Meninas",
+          "c": 0
+        },
+        {
+          "n": "Los fusilamientos",
+          "c": 1
+        },
+        {
+          "n": "La rendición de Breda",
+          "c": 0
+        },
+        {
+          "n": "La maja desnuda",
+          "c": 1
+        },
+        {
+          "n": "El aguador de Sevilla",
+          "c": 0
+        },
+        {
+          "n": "Saturno devorando a su hijo",
+          "c": 1
+        }
+      ],
+      "exp": "Velázquez: Las Meninas, La rendición de Breda, El aguador de Sevilla. Goya: Los fusilamientos, La maja desnuda, Saturno."
+    }
+  },
+  "20260611": {
+    "q0": {
+      "q": "¿En qué continente está Nueva Zelanda?",
+      "opts": [
+        "Asia",
+        "América",
+        "África",
+        "Oceanía"
+      ],
+      "ans": 3,
+      "exp": "Nueva Zelanda está en Oceanía, al suroeste del océano Pacífico. Está formada por dos islas principales y tiene a Maorí como pueblo originario."
+    },
+    "q1": {
+      "q": "El arma más característica de los samuráis japoneses era la ___.",
+      "blank": "katana",
+      "hints": [
+        "Empieza por K",
+        "Espada curva"
+      ],
+      "exp": "La katana es la espada curva característica de los samuráis. Su fabricación era un arte ritual que podía durar semanas."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales con 4 patas o más de 4?",
+      "cats": [
+        "4 patas",
+        "Más de 4 patas"
+      ],
+      "items": [
+        {
+          "n": "Cangrejo",
+          "c": 1
+        },
+        {
+          "n": "Caballo",
+          "c": 0
+        },
+        {
+          "n": "Ciempiés",
+          "c": 1
+        },
+        {
+          "n": "León",
+          "c": 0
+        },
+        {
+          "n": "Araña",
+          "c": 1
+        },
+        {
+          "n": "Vaca",
+          "c": 0
+        }
+      ],
+      "exp": "4 patas: Caballo, León, Vaca. Más de 4: Cangrejo (10), Ciempiés (30-300), Araña (8)."
+    }
+  },
+  "20260612": {
+    "q0": {
+      "q": "¿Cuántos oros ganó España en los JJ.OO. de Barcelona 1992?",
+      "opts": [
+        "8",
+        "13",
+        "22",
+        "28"
+      ],
+      "ans": 1,
+      "exp": "España ganó 13 medallas de oro en los Juegos Olímpicos de Barcelona 1992, su mejor resultado olímpico histórico."
+    },
+    "q1": {
+      "q": "El músico español más célebre del mundo clásico, maestro del violonchelo, fue Pau ___.",
+      "blank": "Casals",
+      "hints": [
+        "Empieza por C",
+        "Catalán"
+      ],
+      "exp": "Pau (Pablo) Casals (1876-1973) fue el chelista más influyente del siglo XX. Nació en el Vendrell, Tarragona."
+    },
+    "q2": {
+      "q": "Clasifica: ¿siglas de organizaciones internacionales?",
+      "cats": [
+        "Organización política",
+        "Organización económica/comercial"
+      ],
+      "items": [
+        {
+          "n": "ONU",
+          "c": 0
+        },
+        {
+          "n": "FMI",
+          "c": 1
+        },
+        {
+          "n": "OTAN",
+          "c": 0
+        },
+        {
+          "n": "OMC",
+          "c": 1
+        },
+        {
+          "n": "UNESCO",
+          "c": 0
+        },
+        {
+          "n": "Banco Mundial",
+          "c": 1
+        }
+      ],
+      "exp": "Políticas/seguridad: ONU, OTAN, UNESCO. Económicas: FMI, OMC, Banco Mundial."
+    }
+  },
+  "20260613": {
+    "q0": {
+      "q": "¿Qué país tiene la bandera con el círculo rojo en fondo blanco?",
+      "opts": [
+        "China",
+        "Corea del Sur",
+        "Singapur",
+        "Japón"
+      ],
+      "ans": 3,
+      "exp": "La bandera de Japón (Hinomaru) tiene un círculo rojo sobre fondo blanco. Representa al sol naciente."
+    },
+    "q1": {
+      "q": "El ácido que se encuentra en el estómago y ayuda a la digestión es el ácido ___.",
+      "blank": "clorhídrico",
+      "hints": [
+        "Empieza por C",
+        "HCl"
+      ],
+      "exp": "El ácido clorhídrico (HCl) permite al estómago descomponer los alimentos y matar bacterias perjudiciales."
+    },
+    "q2": {
+      "q": "Clasifica: ¿planetas interiores o exteriores?",
+      "cats": [
+        "Interior (rocoso)",
+        "Exterior (gaseoso o helado)"
+      ],
+      "items": [
+        {
+          "n": "Mercurio",
+          "c": 0
+        },
+        {
+          "n": "Júpiter",
+          "c": 1
+        },
+        {
+          "n": "Venus",
+          "c": 0
+        },
+        {
+          "n": "Neptuno",
+          "c": 1
+        },
+        {
+          "n": "Tierra",
+          "c": 0
+        },
+        {
+          "n": "Urano",
+          "c": 1
+        }
+      ],
+      "exp": "Interiores/rocosos: Mercurio, Venus, Tierra (y Marte). Exteriores: Júpiter, Neptuno, Urano."
+    }
+  },
+  "20260614": {
+    "q0": {
+      "q": "¿Cuántos equipos participan en la fase de grupos del Mundial de Fútbol desde 2026?",
+      "opts": [
+        "32",
+        "36",
+        "48",
+        "64"
+      ],
+      "ans": 2,
+      "exp": "Desde el Mundial de 2026 (EE.UU., Canadá y México), participarán 48 selecciones, ampliado desde las 32 anteriores."
+    },
+    "q1": {
+      "q": "La ciudad que fue capital del Imperio Romano de Oriente fue ___.",
+      "blank": "Constantinopla",
+      "hints": [
+        "Empieza por C",
+        "Hoy es Estambul"
+      ],
+      "exp": "Constantinopla (hoy Estambul) fue capital del Imperio Romano de Oriente (Bizancio) hasta 1453, cuando cayó ante los otomanos."
+    },
+    "q2": {
+      "q": "Clasifica: ¿premios Nobel o no?",
+      "cats": [
+        "Premio Nobel",
+        "No es Premio Nobel"
+      ],
+      "items": [
+        {
+          "n": "Nobel de Paz",
+          "c": 0
+        },
+        {
+          "n": "Nobel de Economía",
+          "c": 0
+        },
+        {
+          "n": "Nobel de Arte",
+          "c": 1
+        },
+        {
+          "n": "Nobel de Literatura",
+          "c": 0
+        },
+        {
+          "n": "Nobel de Moda",
+          "c": 1
+        },
+        {
+          "n": "Nobel de Física",
+          "c": 0
+        }
+      ],
+      "exp": "Premios Nobel reales: Paz, Economía, Literatura, Física (y también Química y Medicina). No existen: Nobel de Arte, Nobel de Moda."
+    }
+  },
+  "20260615": {
+    "q0": {
+      "q": "¿Cuántos lados tiene un pentágono?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "ans": 1,
+      "exp": "Un pentágono tiene 5 lados. El nombre viene del griego 'penta' (cinco) y 'gonia' (ángulo)."
+    },
+    "q1": {
+      "q": "El animal símbolo de Australia es el ___.",
+      "blank": "canguro",
+      "hints": [
+        "Empieza por C",
+        "Bolsa marsupial"
+      ],
+      "exp": "El canguro es el símbolo nacional de Australia y figura en su escudo. Los hay de más de 30 especies diferentes."
+    },
+    "q2": {
+      "q": "Ordena los planetas del sistema solar de más cercano a más lejano del Sol:",
+      "type": "order",
+      "posLabels": [
+        "1º (más cercano)",
+        "2º",
+        "3º",
+        "4º",
+        "5º (más lejano)"
+      ],
+      "items": [
+        {
+          "n": "Mercurio",
+          "pos": 0
+        },
+        {
+          "n": "Venus",
+          "pos": 1
+        },
+        {
+          "n": "Tierra",
+          "pos": 2
+        },
+        {
+          "n": "Marte",
+          "pos": 3
+        },
+        {
+          "n": "Júpiter",
+          "pos": 4
+        }
+      ],
+      "exp": "Orden correcto: Mercurio · Venus · Tierra · Marte · Júpiter. Los cuatro primeros son planetas rocosos y Júpiter es el primer gigante gaseoso."
+    }
+  },
+  "20260616": {
+    "q0": {
+      "q": "¿Cuál es la segunda ciudad más poblada de España?",
+      "opts": [
+        "Valencia",
+        "Sevilla",
+        "Barcelona",
+        "Bilbao"
+      ],
+      "ans": 2,
+      "exp": "Barcelona es la segunda ciudad de España por población, con unos 1,6 millones de habitantes, tras Madrid."
+    },
+    "q1": {
+      "q": "El elemento cuyo símbolo químico es Fe es el ___.",
+      "blank": "hierro",
+      "hints": [
+        "Empieza por H",
+        "Del latín ferrum"
+      ],
+      "exp": "El hierro (Fe) es el metal más usado en la industria. Su símbolo Fe viene del latín 'ferrum'."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de gobierno democrático o autoritario?",
+      "cats": [
+        "Democrático",
+        "Autoritario"
+      ],
+      "items": [
+        {
+          "n": "Dictadura",
+          "c": 1
+        },
+        {
+          "n": "República parlamentaria",
+          "c": 0
+        },
+        {
+          "n": "Teocracia",
+          "c": 1
+        },
+        {
+          "n": "Monarquía constitucional",
+          "c": 0
+        },
+        {
+          "n": "Oligarquía",
+          "c": 1
+        },
+        {
+          "n": "Democracia directa",
+          "c": 0
+        }
+      ],
+      "exp": "Democráticos: República parlamentaria, Monarquía constitucional, Democracia directa. Autoritarios: Dictadura, Teocracia, Oligarquía."
+    }
+  },
+  "20260617": {
+    "q0": {
+      "q": "¿Qué planeta es conocido como el planeta azul?",
+      "opts": [
+        "Urano",
+        "Neptuno",
+        "Tierra",
+        "Venus"
+      ],
+      "ans": 2,
+      "exp": "La Tierra es el 'planeta azul' por la apariencia de sus océanos desde el espacio. Neptuno también es azul pero ese apodo es de la Tierra."
+    },
+    "q1": {
+      "q": "El director de la película «El Padrino» fue Francis Ford ___.",
+      "blank": "Coppola",
+      "hints": [
+        "Empieza por C",
+        "Cineasta estadounidense"
+      ],
+      "exp": "Francis Ford Coppola dirigió El Padrino en 1972, una de las películas más aclamadas de la historia del cine."
+    },
+    "q2": {
+      "q": "Clasifica: ¿monedas europeas o no europeas?",
+      "cats": [
+        "Europea",
+        "No europea"
+      ],
+      "items": [
+        {
+          "n": "Libra esterlina",
+          "c": 0
+        },
+        {
+          "n": "Yen",
+          "c": 1
+        },
+        {
+          "n": "Euro",
+          "c": 0
+        },
+        {
+          "n": "Dólar",
+          "c": 1
+        },
+        {
+          "n": "Corona sueca",
+          "c": 0
+        },
+        {
+          "n": "Rupia",
+          "c": 1
+        }
+      ],
+      "exp": "Europeas: Libra, Euro, Corona sueca. No europeas: Yen (Japón), Dólar (EE.UU.), Rupia (India/Pakistán)."
+    }
+  },
+  "20260618": {
+    "q0": {
+      "q": "¿En qué año se pintó la Capilla Sixtina?",
+      "opts": [
+        "1475-1480",
+        "1488-1495",
+        "1508-1512",
+        "1520-1525"
+      ],
+      "ans": 2,
+      "exp": "Miguel Ángel pintó el techo de la Capilla Sixtina entre 1508 y 1512, por encargo del Papa Julio II."
+    },
+    "q1": {
+      "q": "El país con más volcanes activos del mundo es ___.",
+      "blank": "Indonesia",
+      "hints": [
+        "Empieza por I",
+        "Archipiélago asiático"
+      ],
+      "exp": "Indonesia tiene más de 130 volcanes activos, más que cualquier otro país del mundo, debido al Anillo de Fuego del Pacífico."
+    },
+    "q2": {
+      "q": "Clasifica: ¿películas de animación o de acción real?",
+      "cats": [
+        "Animación",
+        "Acción real"
+      ],
+      "items": [
+        {
+          "n": "Toy Story",
+          "c": 0
+        },
+        {
+          "n": "Titanic",
+          "c": 1
+        },
+        {
+          "n": "El Rey León",
+          "c": 0
+        },
+        {
+          "n": "Matrix",
+          "c": 1
+        },
+        {
+          "n": "Shrek",
+          "c": 0
+        },
+        {
+          "n": "Gladiator",
+          "c": 1
+        }
+      ],
+      "exp": "Animación: Toy Story, El Rey León, Shrek. Acción real: Titanic, Matrix, Gladiator."
+    }
+  },
+  "20260619": {
+    "q0": {
+      "q": "¿Cuántas estrellas tiene la bandera de EE.UU.?",
+      "opts": [
+        "48",
+        "49",
+        "50",
+        "52"
+      ],
+      "ans": 2,
+      "exp": "La bandera de EE.UU. tiene 50 estrellas, una por cada estado. La última, Hawaii, se añadió en 1960."
+    },
+    "q1": {
+      "q": "El autor de «El señor de los anillos» fue J.R.R. ___.",
+      "blank": "Tolkien",
+      "hints": [
+        "Empieza por T",
+        "Escritor inglés"
+      ],
+      "exp": "J.R.R. Tolkien publicó El Señor de los Anillos entre 1954 y 1955. Es el padre de la fantasía épica moderna."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales carnívoros u omnívoros?",
+      "cats": [
+        "Carnívoro",
+        "Omnívoro"
+      ],
+      "items": [
+        {
+          "n": "León",
+          "c": 0
+        },
+        {
+          "n": "Oso",
+          "c": 1
+        },
+        {
+          "n": "Tiburón",
+          "c": 0
+        },
+        {
+          "n": "Cerdo",
+          "c": 1
+        },
+        {
+          "n": "Águila",
+          "c": 0
+        },
+        {
+          "n": "Cuervo",
+          "c": 1
+        }
+      ],
+      "exp": "Carnívoros: León, Tiburón, Águila. Omnívoros: Oso, Cerdo, Cuervo."
+    }
+  },
+  "20260620": {
+    "q0": {
+      "q": "¿Cuál es el país más extenso de América del Sur?",
+      "opts": [
+        "Argentina",
+        "Colombia",
+        "Perú",
+        "Brasil"
+      ],
+      "ans": 3,
+      "exp": "Brasil es el país más extenso de América del Sur, con 8,5 millones de km², y también el más poblado del continente."
+    },
+    "q1": {
+      "q": "El planeta más cercano al Sol es el ___.",
+      "blank": "Mercurio",
+      "hints": [
+        "Empieza por M",
+        "El más pequeño del sistema solar"
+      ],
+      "exp": "Mercurio es el planeta más cercano al Sol y el más pequeño del sistema solar. Un año en Mercurio dura 88 días terrestres."
+    },
+    "q2": {
+      "q": "Ordena los 5 países más grandes del mundo de mayor a menor superficie:",
+      "type": "order",
+      "posLabels": [
+        "1º (mayor)",
+        "2º",
+        "3º",
+        "4º",
+        "5º"
+      ],
+      "items": [
+        {
+          "n": "Rusia",
+          "pos": 0
+        },
+        {
+          "n": "Canadá",
+          "pos": 1
+        },
+        {
+          "n": "EE.UU.",
+          "pos": 2
+        },
+        {
+          "n": "China",
+          "pos": 3
+        },
+        {
+          "n": "Brasil",
+          "pos": 4
+        }
+      ],
+      "exp": "Orden por superficie: 1º Rusia (17,1M km²) · 2º Canadá (10M) · 3º EE.UU. (9,8M) · 4º China (9,6M) · 5º Brasil (8,5M km²)."
+    }
+  },
+  "20260621": {
+    "q0": {
+      "q": "¿Qué tipo de estrella es nuestro Sol?",
+      "opts": [
+        "Gigante roja",
+        "Enana blanca",
+        "Estrella de neutrones",
+        "Enana amarilla"
+      ],
+      "ans": 3,
+      "exp": "El Sol es una enana amarilla (tipo espectral G), una estrella de tamaño medio. Dentro de unos 5.000 millones de años se convertirá en gigante roja."
+    },
+    "q1": {
+      "q": "El científico que descubrió la penicilina se llamaba Alexander ___.",
+      "blank": "Fleming",
+      "hints": [
+        "Empieza por F",
+        "Escocés, Premio Nobel"
+      ],
+      "exp": "Alexander Fleming descubrió la penicilina en 1928 al observar que un moho (Penicillium) mataba bacterias. Recibió el Nobel en 1945."
+    },
+    "q2": {
+      "q": "Clasifica: ¿instrumentos de percusión o de viento?",
+      "cats": [
+        "Percusión",
+        "Viento"
+      ],
+      "items": [
+        {
+          "n": "Tambor",
+          "c": 0
+        },
+        {
+          "n": "Trompeta",
+          "c": 1
+        },
+        {
+          "n": "Xilófono",
+          "c": 0
+        },
+        {
+          "n": "Saxofón",
+          "c": 1
+        },
+        {
+          "n": "Platillos",
+          "c": 0
+        },
+        {
+          "n": "Clarinete",
+          "c": 1
+        }
+      ],
+      "exp": "Percusión: Tambor, Xilófono, Platillos. Viento: Trompeta, Saxofón, Clarinete."
+    }
+  },
+  "20260622": {
+    "q0": {
+      "q": "¿En qué deporte se usa un stick para golpear una pelota o disco?",
+      "opts": [
+        "Squash",
+        "Golf",
+        "Hockey",
+        "Pádel"
+      ],
+      "ans": 2,
+      "exp": "El hockey se juega con un stick para golpear una pelota (hockey hierba) o un disco (hockey hielo). El golf también usa palo, pero se llama club, no stick."
+    },
+    "q1": {
+      "q": "El primer satélite artificial lanzado al espacio se llamó ___.",
+      "blank": "Sputnik",
+      "hints": [
+        "Empieza por S",
+        "Soviético, 1957"
+      ],
+      "exp": "El Sputnik 1 fue lanzado el 4 de octubre de 1957 por la Unión Soviética, iniciando la era espacial."
+    },
+    "q2": {
+      "q": "Clasifica: ¿obras de arquitectura española?",
+      "cats": [
+        "Española",
+        "No española"
+      ],
+      "items": [
+        {
+          "n": "Sagrada Familia",
+          "c": 0
+        },
+        {
+          "n": "Coliseo",
+          "c": 1
+        },
+        {
+          "n": "La Alhambra",
+          "c": 0
+        },
+        {
+          "n": "Machu Picchu",
+          "c": 1
+        },
+        {
+          "n": "El Escorial",
+          "c": 0
+        },
+        {
+          "n": "Angkor Wat",
+          "c": 1
+        }
+      ],
+      "exp": "Española: Sagrada Familia (Barcelona), La Alhambra (Granada), El Escorial (Madrid). No española: Coliseo (Roma), Machu Picchu (Perú), Angkor Wat (Camboya)."
+    }
+  },
+  "20260623": {
+    "q0": {
+      "q": "¿Cuántos meses tienen 31 días?",
+      "opts": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "ans": 2,
+      "exp": "Hay 7 meses con 31 días: enero, marzo, mayo, julio, agosto, octubre y diciembre."
+    },
+    "q1": {
+      "q": "El dios griego del mar era ___.",
+      "blank": "Poseidón",
+      "hints": [
+        "Empieza por P",
+        "Tridente como símbolo"
+      ],
+      "exp": "Poseidón era el dios del mar en la mitología griega. Su equivalente romano era Neptuno. Llevaba un tridente como símbolo de poder."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales de países africanos?",
+      "cats": [
+        "Capital africana",
+        "No es capital africana"
+      ],
+      "items": [
+        {
+          "n": "Nairobi",
+          "c": 0
+        },
+        {
+          "n": "Casablanca",
+          "c": 1
+        },
+        {
+          "n": "Addis Abeba",
+          "c": 0
+        },
+        {
+          "n": "Alejandría",
+          "c": 1
+        },
+        {
+          "n": "Lagos",
+          "c": 1
+        },
+        {
+          "n": "Kenia - Nairobi",
+          "c": 0
+        }
+      ],
+      "exp": "Capitales africanas: Nairobi (Kenia), Addis Abeba (Etiopía). No capitales: Casablanca (Marruecos, pero capital es Rabat), Alejandría (Egipto, capital es El Cairo), Lagos (Nigeria, capital es Abuya)."
+    }
+  },
+  "20260624": {
+    "q0": {
+      "q": "¿Qué gas forma la mayor parte del aire que respiramos?",
+      "opts": [
+        "Oxígeno",
+        "Argón",
+        "Dióxido de carbono",
+        "Nitrógeno"
+      ],
+      "ans": 3,
+      "exp": "El nitrógeno forma el 78% del aire. El oxígeno representa el 21% y el resto son otros gases como argón y CO₂."
+    },
+    "q1": {
+      "q": "El escritor de «El viejo y el mar» fue Ernest ___.",
+      "blank": "Hemingway",
+      "hints": [
+        "Empieza por H",
+        "Premio Nobel 1954"
+      ],
+      "exp": "Ernest Hemingway publicó El viejo y el mar en 1952. Ganó el Premio Nobel de Literatura en 1954."
+    },
+    "q2": {
+      "q": "Clasifica: ¿enfermedades víricas o bacterianas?",
+      "cats": [
+        "Vírica",
+        "Bacteriana"
+      ],
+      "items": [
+        {
+          "n": "Gripe",
+          "c": 0
+        },
+        {
+          "n": "Tuberculosis",
+          "c": 1
+        },
+        {
+          "n": "COVID-19",
+          "c": 0
+        },
+        {
+          "n": "Salmonelosis",
+          "c": 1
+        },
+        {
+          "n": "Varicela",
+          "c": 0
+        },
+        {
+          "n": "Tétanos",
+          "c": 1
+        }
+      ],
+      "exp": "Víricas: Gripe, COVID-19, Varicela. Bacterianas: Tuberculosis, Salmonelosis, Tétanos."
+    }
+  },
+  "20260625": {
+    "q0": {
+      "q": "¿Cuántas teclas negras tiene un piano estándar?",
+      "opts": [
+        "32",
+        "36",
+        "38",
+        "40"
+      ],
+      "ans": 1,
+      "exp": "Un piano estándar tiene 36 teclas negras (también llamadas sostenidos y bemoles) distribuidas en grupos de 2 y 3."
+    },
+    "q1": {
+      "q": "La palabra 'robot' fue creada por el escritor checo Karel ___.",
+      "blank": "Čapek",
+      "hints": [
+        "Č _ P _ K",
+        "Pieza teatral R.U.R."
+      ],
+      "exp": "Karel Čapek introdujo la palabra 'robot' en su obra teatral R.U.R. (Robots Universales de Rossum) en 1920."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales de países de América Central?",
+      "cats": [
+        "América Central",
+        "No es América Central"
+      ],
+      "items": [
+        {
+          "n": "San José",
+          "c": 0
+        },
+        {
+          "n": "Lima",
+          "c": 1
+        },
+        {
+          "n": "Ciudad de Guatemala",
+          "c": 0
+        },
+        {
+          "n": "Buenos Aires",
+          "c": 1
+        },
+        {
+          "n": "Tegucigalpa",
+          "c": 0
+        },
+        {
+          "n": "La Paz",
+          "c": 1
+        }
+      ],
+      "exp": "América Central: San José (Costa Rica), Ciudad de Guatemala, Tegucigalpa (Honduras). No: Lima (Perú), Buenos Aires (Argentina), La Paz (Bolivia)."
+    }
+  },
+  "20260626": {
+    "q0": {
+      "q": "¿Cuál es el país con más fronteras terrestres?",
+      "opts": [
+        "China",
+        "Rusia",
+        "Brasil",
+        "Francia"
+      ],
+      "ans": 1,
+      "exp": "China tiene 14 países fronterizos y Rusia también 14, empatando como los países con más fronteras del mundo."
+    },
+    "q1": {
+      "q": "La capital de Suecia es ___.",
+      "blank": "Estocolmo",
+      "hints": [
+        "Empieza por E",
+        "Escandinavia"
+      ],
+      "exp": "Estocolmo es la capital y ciudad más grande de Suecia, situada en el lago Mälaren, cerca del mar Báltico."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de energía renovable o no renovable?",
+      "cats": [
+        "Renovable",
+        "No renovable"
+      ],
+      "items": [
+        {
+          "n": "Solar",
+          "c": 0
+        },
+        {
+          "n": "Carbón",
+          "c": 1
+        },
+        {
+          "n": "Eólica",
+          "c": 0
+        },
+        {
+          "n": "Petróleo",
+          "c": 1
+        },
+        {
+          "n": "Hidroeléctrica",
+          "c": 0
+        },
+        {
+          "n": "Gas natural",
+          "c": 1
+        }
+      ],
+      "exp": "Renovables: Solar, Eólica, Hidroeléctrica. No renovables (combustibles fósiles): Carbón, Petróleo, Gas natural."
+    }
+  },
+  "20260627": {
+    "q0": {
+      "q": "¿Qué fórmula matemática es E=mc²?",
+      "opts": [
+        "Ley de gravedad",
+        "Teoría de la relatividad especial",
+        "Principio de incertidumbre",
+        "Ley de Ohm"
+      ],
+      "ans": 1,
+      "exp": "E=mc² es la ecuación más famosa de la teoría de la relatividad especial de Einstein (1905). Expresa que la energía es igual a la masa por la velocidad de la luz al cuadrado."
+    },
+    "q1": {
+      "q": "El barco hundido más famoso de la historia es el ___.",
+      "blank": "Titanic",
+      "hints": [
+        "Empieza por T",
+        "1912, Atlántico Norte"
+      ],
+      "exp": "El RMS Titanic se hundió el 15 de abril de 1912 tras chocar con un iceberg, costando la vida de más de 1.500 personas."
+    },
+    "q2": {
+      "q": "Clasifica: ¿elementos en estado líquido o sólido a temperatura ambiente?",
+      "cats": [
+        "Líquido (25°C)",
+        "Sólido (25°C)"
+      ],
+      "items": [
+        {
+          "n": "Agua",
+          "c": 0
+        },
+        {
+          "n": "Sal común",
+          "c": 1
+        },
+        {
+          "n": "Mercurio",
+          "c": 0
+        },
+        {
+          "n": "Hierro",
+          "c": 1
+        },
+        {
+          "n": "Alcohol",
+          "c": 0
+        },
+        {
+          "n": "Oro",
+          "c": 1
+        }
+      ],
+      "exp": "Líquidos a 25°C: Agua, Mercurio, Alcohol. Sólidos a 25°C: Sal común, Hierro, Oro."
+    }
+  },
+  "20260628": {
+    "q0": {
+      "q": "¿En qué año se produjo la Revolución Americana (Independencia de EE.UU.)?",
+      "opts": [
+        "1770",
+        "1776",
+        "1783",
+        "1789"
+      ],
+      "ans": 1,
+      "exp": "La Declaración de Independencia de EE.UU. fue firmada el 4 de julio de 1776 por los Padres Fundadores."
+    },
+    "q1": {
+      "q": "El nombre del famoso oso de la ficción que vivía en el Bosque de los Cien Acres era ___.",
+      "blank": "Winnie",
+      "hints": [
+        "Empieza por W",
+        "Oso de miel"
+      ],
+      "exp": "Winnie the Pooh (o Winnie Pooh) fue creado por A.A. Milne en 1926. El nombre viene de una osa real llamada Winnie."
+    },
+    "q2": {
+      "q": "Ordena estos hitos históricos del más antiguo al más reciente:",
+      "type": "order",
+      "posLabels": [
+        "1º (más antiguo)",
+        "2º",
+        "3º",
+        "4º",
+        "5º (más reciente)"
+      ],
+      "items": [
+        {
+          "n": "Caída del Imperio Romano",
+          "pos": 0
+        },
+        {
+          "n": "Descubrimiento de América",
+          "pos": 1
+        },
+        {
+          "n": "Revolución Francesa",
+          "pos": 2
+        },
+        {
+          "n": "1ª Guerra Mundial",
+          "pos": 3
+        },
+        {
+          "n": "Caída del Muro de Berlín",
+          "pos": 4
+        }
+      ],
+      "exp": "Orden cronológico: Caída del Imperio Romano (476 d.C.) · Descubrimiento de América (1492) · Revolución Francesa (1789) · 1ª GM (1914) · Caída del Muro de Berlín (1989)."
+    }
+  },
+  "20260629": {
+    "q0": {
+      "q": "¿Cuál es el gentilicio de los habitantes de Lisboa?",
+      "opts": [
+        "Lisboetas",
+        "Lisboanos",
+        "Alfacinhas",
+        "Lisboeiros"
+      ],
+      "ans": 2,
+      "exp": "Los habitantes de Lisboa se llaman 'alfacinhas' en portugués coloquial (alface = lechuga). En formal se usa lisboeta."
+    },
+    "q1": {
+      "q": "El primer humano en caminar en la Luna fue Neil ___.",
+      "blank": "Armstrong",
+      "hints": [
+        "Empieza por A",
+        "Apollo 11"
+      ],
+      "exp": "Neil Armstrong pisó la Luna el 20 de julio de 1969 en la misión Apollo 11. Su frase fue: 'Un pequeño paso para el hombre...'"
+    },
+    "q2": {
+      "q": "Clasifica: ¿países con selva tropical o con desierto predominante?",
+      "cats": [
+        "Selva tropical",
+        "Desierto"
+      ],
+      "items": [
+        {
+          "n": "Brasil",
+          "c": 0
+        },
+        {
+          "n": "Egipto",
+          "c": 1
+        },
+        {
+          "n": "Congo",
+          "c": 0
+        },
+        {
+          "n": "Arabia Saudí",
+          "c": 1
+        },
+        {
+          "n": "Colombia",
+          "c": 0
+        },
+        {
+          "n": "Libia",
+          "c": 1
+        }
+      ],
+      "exp": "Selva tropical: Brasil, Congo, Colombia. Desierto predominante: Egipto, Arabia Saudí, Libia."
+    }
+  },
+  "20260630": {
+    "q0": {
+      "q": "¿Qué sigla se usa para designar la inteligencia artificial?",
+      "opts": [
+        "AI",
+        "IA",
+        "IL",
+        "IC"
+      ],
+      "ans": 1,
+      "exp": "En español se usa IA (Inteligencia Artificial) y en inglés AI (Artificial Intelligence). Ambas son aceptadas en contexto internacional."
+    },
+    "q1": {
+      "q": "El volcán que destruyó Pompeya fue el ___.",
+      "blank": "Vesubio",
+      "hints": [
+        "Empieza por V",
+        "Italia, año 79 d.C."
+      ],
+      "exp": "El Vesubio erupcionó en el año 79 d.C. y enterró Pompeya y Herculano bajo cenizas y lava, conservando la ciudad durante siglos."
+    },
+    "q2": {
+      "q": "Clasifica: ¿idiomas romances o germánicos?",
+      "cats": [
+        "Romance",
+        "Germánico"
+      ],
+      "items": [
+        {
+          "n": "Italiano",
+          "c": 0
+        },
+        {
+          "n": "Alemán",
+          "c": 1
+        },
+        {
+          "n": "Portugués",
+          "c": 0
+        },
+        {
+          "n": "Inglés",
+          "c": 1
+        },
+        {
+          "n": "Catalán",
+          "c": 0
+        },
+        {
+          "n": "Neerlandés",
+          "c": 1
+        }
+      ],
+      "exp": "Romances (del latín): Italiano, Portugués, Catalán. Germánicos: Alemán, Inglés, Neerlandés."
+    }
+  },
+  "20260701": {
+    "q0": {
+      "q": "¿Cuál es la capital de Australia?",
+      "opts": [
+        "Sídney",
+        "Melbourne",
+        "Perth",
+        "Canberra"
+      ],
+      "ans": 3,
+      "exp": "Canberra es la capital de Australia, construida especialmente para serlo a principios del siglo XX para resolver la rivalidad entre Sídney y Melbourne."
+    },
+    "q1": {
+      "q": "El nombre del científico que formuló las leyes del movimiento planetario fue Johannes ___.",
+      "blank": "Kepler",
+      "hints": [
+        "Empieza por K",
+        "Astrónomo alemán"
+      ],
+      "exp": "Johannes Kepler formuló las tres leyes del movimiento planetario a principios del siglo XVII, demostrando que las órbitas son elípticas."
+    },
+    "q2": {
+      "q": "Clasifica: ¿partes de una célula?",
+      "cats": [
+        "Célula animal",
+        "Solo en célula vegetal"
+      ],
+      "items": [
+        {
+          "n": "Mitocondria",
+          "c": 0
+        },
+        {
+          "n": "Cloroplasto",
+          "c": 1
+        },
+        {
+          "n": "Núcleo",
+          "c": 0
+        },
+        {
+          "n": "Pared celular",
+          "c": 1
+        },
+        {
+          "n": "Membrana plasmática",
+          "c": 0
+        },
+        {
+          "n": "Vacuola central",
+          "c": 1
+        }
+      ],
+      "exp": "En ambas (pero clasificamos animales): Mitocondria, Núcleo, Membrana plasmática. Solo en vegetales: Cloroplasto, Pared celular, Vacuola central."
+    }
+  },
+  "20260702": {
+    "q0": {
+      "q": "¿Quién fue el primer secretario general de la OTAN?",
+      "opts": [
+        "Dwight Eisenhower",
+        "Hastings Ismay",
+        "Bernard Montgomery",
+        "Winston Churchill"
+      ],
+      "ans": 1,
+      "exp": "Lord Hastings Ismay fue el primer Secretario General de la OTAN (1952-1957). Acuñó la famosa frase sobre mantener a EE.UU. dentro, Rusia fuera y Alemania abajo."
+    },
+    "q1": {
+      "q": "El país que más café produce en el mundo es ___.",
+      "blank": "Brasil",
+      "hints": [
+        "Empieza por B",
+        "América del Sur"
+      ],
+      "exp": "Brasil produce alrededor del 35-40% del café mundial, seguido de Vietnam y Colombia. Es el mayor exportador desde el siglo XIX."
+    },
+    "q2": {
+      "q": "Clasifica: ¿pintores del Impresionismo o del Expresionismo?",
+      "cats": [
+        "Impresionismo",
+        "Expresionismo"
+      ],
+      "items": [
+        {
+          "n": "Monet",
+          "c": 0
+        },
+        {
+          "n": "Munch",
+          "c": 1
+        },
+        {
+          "n": "Renoir",
+          "c": 0
+        },
+        {
+          "n": "Kirchner",
+          "c": 1
+        },
+        {
+          "n": "Degas",
+          "c": 0
+        },
+        {
+          "n": "Kandinsky",
+          "c": 1
+        }
+      ],
+      "exp": "Impresionismo: Monet, Renoir, Degas. Expresionismo: Munch (El grito), Kirchner, Kandinsky."
+    }
+  },
+  "20260703": {
+    "q0": {
+      "q": "¿Cuántas veces ha ganado Brasil el Mundial de Fútbol?",
+      "opts": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "ans": 2,
+      "exp": "Brasil ha ganado 5 Copas del Mundo: 1958, 1962, 1970, 1994 y 2002. Es el país con más títulos mundialistas."
+    },
+    "q1": {
+      "q": "El astrónomo polaco que propuso que la Tierra gira alrededor del Sol fue Nicolás ___.",
+      "blank": "Copérnico",
+      "hints": [
+        "Empieza por C",
+        "Modelo heliocéntrico"
+      ],
+      "exp": "Nicolás Copérnico propuso el modelo heliocéntrico en 1543 en su obra 'De revolutionibus', desafiando la visión geocéntrica de Ptolomeo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales de países de Oriente Medio?",
+      "cats": [
+        "Capital de Oriente Medio",
+        "No es de Oriente Medio"
+      ],
+      "items": [
+        {
+          "n": "Bagdad",
+          "c": 0
+        },
+        {
+          "n": "Karachi",
+          "c": 1
+        },
+        {
+          "n": "Teherán",
+          "c": 0
+        },
+        {
+          "n": "Mumbai",
+          "c": 1
+        },
+        {
+          "n": "Ammán",
+          "c": 0
+        },
+        {
+          "n": "Kabul",
+          "c": 1
+        }
+      ],
+      "exp": "Oriente Medio: Bagdad (Irak), Teherán (Irán), Ammán (Jordania). No: Karachi y Mumbai (Asia meridional), Kabul (Afganistán, Asia central)."
+    }
+  },
+  "20260704": {
+    "q0": {
+      "q": "¿Qué significa 'km/h'?",
+      "opts": [
+        "Kilómetros por hectárea",
+        "Kilómetros por hora",
+        "Kilovatios por hora",
+        "Kilómetros en horizontal"
+      ],
+      "ans": 1,
+      "exp": "km/h significa kilómetros por hora, la unidad de velocidad más usada en la vida cotidiana. En física se prefiere m/s (metros por segundo)."
+    },
+    "q1": {
+      "q": "El país europeo con más islas del mundo es ___.",
+      "blank": "Suecia",
+      "hints": [
+        "Empieza por S",
+        "Escandinavia"
+      ],
+      "exp": "Suecia tiene más de 220.000 islas, aunque la mayoría son deshabitadas. Es el país con más islas del mundo."
+    },
+    "q2": {
+      "q": "Clasifica: ¿términos de música clásica?",
+      "cats": [
+        "Dinámica (volumen)",
+        "Tempo (velocidad)"
+      ],
+      "items": [
+        {
+          "n": "Forte",
+          "c": 0
+        },
+        {
+          "n": "Allegro",
+          "c": 1
+        },
+        {
+          "n": "Piano (música)",
+          "c": 0
+        },
+        {
+          "n": "Andante",
+          "c": 1
+        },
+        {
+          "n": "Fortissimo",
+          "c": 0
+        },
+        {
+          "n": "Presto",
+          "c": 1
+        }
+      ],
+      "exp": "Dinámica: Forte (fuerte), Piano (suave), Fortissimo (muy fuerte). Tempo: Allegro (rápido), Andante (moderado), Presto (muy rápido)."
+    }
+  },
+  "20260705": {
+    "q0": {
+      "q": "¿Cuál es el mamífero más pequeño del mundo?",
+      "opts": [
+        "Ratón enano",
+        "Musaraña etrusca",
+        "Murciélago nariz de cerdo",
+        "Lirón enano"
+      ],
+      "ans": 2,
+      "exp": "La musaraña etrusca pesa apenas 1,8 gramos y mide unos 4 cm, siendo el mamífero terrestre más pequeño del mundo."
+    },
+    "q1": {
+      "q": "La obra arquitectónica de Gaudí en Barcelona símbolo de Cataluña es la Sagrada ___.",
+      "blank": "Família",
+      "hints": [
+        "Empieza por F",
+        "Templo expiatorio"
+      ],
+      "exp": "La Sagrada Família, diseñada por Antoni Gaudí, lleva en construcción desde 1882. Se espera que concluya hacia 2026."
+    },
+    "q2": {
+      "q": "Ordena los 5 océanos del mundo de mayor a menor superficie:",
+      "type": "order",
+      "posLabels": [
+        "1º (mayor)",
+        "2º",
+        "3º",
+        "4º",
+        "5º (menor)"
+      ],
+      "items": [
+        {
+          "n": "Pacífico",
+          "pos": 0
+        },
+        {
+          "n": "Atlántico",
+          "pos": 1
+        },
+        {
+          "n": "Índico",
+          "pos": 2
+        },
+        {
+          "n": "Antártico",
+          "pos": 3
+        },
+        {
+          "n": "Ártico",
+          "pos": 4
+        }
+      ],
+      "exp": "Orden por superficie: 1º Pacífico (165M km²) · 2º Atlántico (106M) · 3º Índico (73M) · 4º Antártico (20M) · 5º Ártico (14M km²)."
+    }
+  },
+  "20260706": {
+    "q0": {
+      "q": "¿Cuántos husos horarios tiene China?",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "ans": 0,
+      "exp": "A pesar de su enorme extensión (debería tener 5 husos), China usa un único huso horario oficial (UTC+8) por razones políticas."
+    },
+    "q1": {
+      "q": "El fundador del psicoanálisis fue Sigmund ___.",
+      "blank": "Freud",
+      "hints": [
+        "Empieza por F",
+        "Vienés, siglo XIX-XX"
+      ],
+      "exp": "Sigmund Freud (1856-1939) fundó el psicoanálisis y conceptos como el inconsciente, el id, el ego y el superego."
+    },
+    "q2": {
+      "q": "Clasifica: ¿elementos del sistema solar?",
+      "cats": [
+        "Planeta enano",
+        "Luna / Satélite"
+      ],
+      "items": [
+        {
+          "n": "Plutón",
+          "c": 0
+        },
+        {
+          "n": "Titán",
+          "c": 1
+        },
+        {
+          "n": "Eris",
+          "c": 0
+        },
+        {
+          "n": "Ganímedes",
+          "c": 1
+        },
+        {
+          "n": "Ceres",
+          "c": 0
+        },
+        {
+          "n": "Europa",
+          "c": 1
+        }
+      ],
+      "exp": "Planetas enanos: Plutón, Eris, Ceres. Satélites/lunas: Titán (de Saturno), Ganímedes (de Júpiter), Europa (de Júpiter)."
+    }
+  },
+  "20260707": {
+    "q0": {
+      "q": "¿Quién escribió «Orgullo y Prejuicio»?",
+      "opts": [
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Mary Shelley",
+        "Jane Austen"
+      ],
+      "ans": 3,
+      "exp": "Jane Austen publicó Orgullo y Prejuicio en 1813. Es una de las novelas más leídas en lengua inglesa."
+    },
+    "q1": {
+      "q": "El país que acoge la sede de la OMS (Organización Mundial de la Salud) es ___.",
+      "blank": "Suiza",
+      "hints": [
+        "Empieza por S",
+        "Ginebra"
+      ],
+      "exp": "La OMS tiene su sede en Ginebra, Suiza, y fue fundada el 7 de abril de 1948, fecha que se celebra como Día Mundial de la Salud."
+    },
+    "q2": {
+      "q": "Clasifica: ¿partes de una flor?",
+      "cats": [
+        "Parte masculina",
+        "Parte femenina"
+      ],
+      "items": [
+        {
+          "n": "Estambre",
+          "c": 0
+        },
+        {
+          "n": "Pistilo",
+          "c": 1
+        },
+        {
+          "n": "Antera",
+          "c": 0
+        },
+        {
+          "n": "Estigma",
+          "c": 1
+        },
+        {
+          "n": "Filamento",
+          "c": 0
+        },
+        {
+          "n": "Ovario",
+          "c": 1
+        }
+      ],
+      "exp": "Masculinas: Estambre, Antera, Filamento. Femeninas: Pistilo, Estigma, Ovario."
+    }
+  },
+  "20260708": {
+    "q0": {
+      "q": "¿Cuántas patas tiene un milpiés?",
+      "opts": [
+        "Exactamente 1000",
+        "Entre 30 y 750",
+        "Siempre 100",
+        "Exactamente 200"
+      ],
+      "ans": 1,
+      "exp": "Los milpiés no tienen exactamente 1000 patas: pueden tener entre 30 y 750 según la especie. El nombre es una exageración popular."
+    },
+    "q1": {
+      "q": "El nombre de la primera novela escrita por una mujer considerada como la primera novela gótica fue «Frankenstein», de Mary ___.",
+      "blank": "Shelley",
+      "hints": [
+        "Empieza por S",
+        "Inglesa, 1797-1851"
+      ],
+      "exp": "Mary Shelley publicó Frankenstein en 1818 a los 20 años. Es considerada la madre de la ciencia ficción."
+    },
+    "q2": {
+      "q": "Clasifica: ¿divisiones de la historia?",
+      "cats": [
+        "Edad Antigua",
+        "Edad Moderna"
+      ],
+      "items": [
+        {
+          "n": "Imperio Romano",
+          "c": 0
+        },
+        {
+          "n": "Renacimiento",
+          "c": 1
+        },
+        {
+          "n": "Civilización egipcia",
+          "c": 0
+        },
+        {
+          "n": "Reforma protestante",
+          "c": 1
+        },
+        {
+          "n": "Grecia clásica",
+          "c": 0
+        },
+        {
+          "n": "Conquista de América",
+          "c": 1
+        }
+      ],
+      "exp": "Antigua (hasta 476 d.C.): Imperio Romano, Civilización egipcia, Grecia clásica. Moderna (1453-1789): Renacimiento, Reforma protestante, Conquista de América."
+    }
+  },
+  "20260709": {
+    "q0": {
+      "q": "¿En cuántas partes se divide el Quijote?",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": 1,
+      "exp": "El Quijote tiene dos partes: la primera publicada en 1605 y la segunda en 1615. Cervantes escribió la segunda parte para responder a una versión apócrifa."
+    },
+    "q1": {
+      "q": "La capital de Grecia es ___.",
+      "blank": "Atenas",
+      "hints": [
+        "Empieza por A",
+        "Diosa Atenea"
+      ],
+      "exp": "Atenas es la capital de Grecia y una de las ciudades más antiguas del mundo, con una historia de 3.400 años."
+    },
+    "q2": {
+      "q": "Clasifica: ¿unidades del Sistema Internacional de Medidas?",
+      "cats": [
+        "Unidad SI",
+        "No es unidad SI"
+      ],
+      "items": [
+        {
+          "n": "Metro",
+          "c": 0
+        },
+        {
+          "n": "Pie",
+          "c": 1
+        },
+        {
+          "n": "Kilogramo",
+          "c": 0
+        },
+        {
+          "n": "Libra",
+          "c": 1
+        },
+        {
+          "n": "Segundo",
+          "c": 0
+        },
+        {
+          "n": "Milla",
+          "c": 1
+        }
+      ],
+      "exp": "Unidades SI: Metro (longitud), Kilogramo (masa), Segundo (tiempo). No SI: Pie, Libra (imperiales), Milla."
+    }
+  },
+  "20260710": {
+    "q0": {
+      "q": "¿Cuál es el tejido más extenso del cuerpo humano?",
+      "opts": [
+        "El músculo",
+        "El hígado",
+        "La piel",
+        "El intestino"
+      ],
+      "ans": 2,
+      "exp": "La piel es el órgano más grande del cuerpo humano, con una superficie de 1,5-2 m² y un peso de unos 3-4 kg en un adulto."
+    },
+    "q1": {
+      "q": "La figura literaria que consiste en comparar dos cosas usando 'como' o 'cual' se llama ___.",
+      "blank": "símil",
+      "hints": [
+        "Empieza por S",
+        "Figura retórica"
+      ],
+      "exp": "El símil (o comparación) establece semejanza entre dos términos usando 'como', 'cual', 'parece', etc. Ej: 'Sus ojos brillaban como estrellas'."
+    },
+    "q2": {
+      "q": "Clasifica: ¿teorías o leyes científicas?",
+      "cats": [
+        "Teoría",
+        "Ley"
+      ],
+      "items": [
+        {
+          "n": "Evolución",
+          "c": 0
+        },
+        {
+          "n": "Gravedad universal",
+          "c": 1
+        },
+        {
+          "n": "Relatividad",
+          "c": 0
+        },
+        {
+          "n": "Conservación de la energía",
+          "c": 1
+        },
+        {
+          "n": "Big Bang",
+          "c": 0
+        },
+        {
+          "n": "Boyle-Mariotte",
+          "c": 1
+        }
+      ],
+      "exp": "Teorías (marcos explicativos): Evolución, Relatividad, Big Bang. Leyes (relaciones matemáticas verificadas): Gravedad universal, Conservación de la energía, Boyle-Mariotte."
+    }
+  },
+  "20260711": {
+    "q0": {
+      "q": "¿De cuántas cuerdas suele tener un violín?",
+      "opts": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "ans": 1,
+      "exp": "El violín tiene 4 cuerdas, afinadas en Sol, Re, La y Mi (de más grave a más aguda). Es el instrumento de cuerda frotada más pequeño de la orquesta."
+    },
+    "q1": {
+      "q": "El escritor francés de «En busca del tiempo perdido» fue Marcel ___.",
+      "blank": "Proust",
+      "hints": [
+        "Empieza por P",
+        "París, 1871-1922"
+      ],
+      "exp": "Marcel Proust escribió 'En busca del tiempo perdido' en 7 volúmenes entre 1913 y 1927. Es considerada la novela más larga de la literatura universal."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de habla francesa?",
+      "cats": [
+        "Habla francesa",
+        "No habla francesa"
+      ],
+      "items": [
+        {
+          "n": "Suiza",
+          "c": 0
+        },
+        {
+          "n": "Bélgica",
+          "c": 0
+        },
+        {
+          "n": "Austria",
+          "c": 1
+        },
+        {
+          "n": "Argelia",
+          "c": 0
+        },
+        {
+          "n": "Holanda",
+          "c": 1
+        },
+        {
+          "n": "Portugal",
+          "c": 1
+        }
+      ],
+      "exp": "Habla francesa (entre otros idiomas o como oficial): Suiza, Bélgica, Argelia. No habla francesa: Austria (alemán), Holanda (neerlandés), Portugal (portugués)."
+    }
+  },
+  "20260712": {
+    "q0": {
+      "q": "¿Qué color se obtiene mezclando rojo y amarillo?",
+      "opts": [
+        "Violeta",
+        "Verde",
+        "Naranja",
+        "Marrón"
+      ],
+      "ans": 2,
+      "exp": "Mezclando rojo y amarillo se obtiene naranja. Es uno de los tres colores secundarios del modelo RYB (rojo-amarillo-azul)."
+    },
+    "q1": {
+      "q": "La batalla de Waterloo (1815) supuso la derrota definitiva de ___.",
+      "blank": "Napoleón",
+      "hints": [
+        "Empieza por N",
+        "Emperador de Francia"
+      ],
+      "exp": "En la batalla de Waterloo (18 de junio de 1815), Napoleón Bonaparte fue derrotado definitivamente por Wellington y Blücher."
+    },
+    "q2": {
+      "q": "Clasifica: ¿teorías filosóficas o corrientes artísticas?",
+      "cats": [
+        "Filosofía",
+        "Arte"
+      ],
+      "items": [
+        {
+          "n": "Existencialismo",
+          "c": 0
+        },
+        {
+          "n": "Cubismo",
+          "c": 1
+        },
+        {
+          "n": "Empirismo",
+          "c": 0
+        },
+        {
+          "n": "Dadaísmo",
+          "c": 1
+        },
+        {
+          "n": "Racionalismo",
+          "c": 0
+        },
+        {
+          "n": "Fauvismo",
+          "c": 1
+        }
+      ],
+      "exp": "Filosofía: Existencialismo, Empirismo, Racionalismo. Arte: Cubismo (Picasso), Dadaísmo, Fauvismo."
+    }
+  },
+  "20260713": {
+    "q0": {
+      "q": "¿Cuántos huesos tiene el cráneo humano adulto?",
+      "opts": [
+        "6",
+        "12",
+        "22",
+        "28"
+      ],
+      "ans": 2,
+      "exp": "El cráneo adulto tiene 22 huesos: 8 forman el neurocráneo (protegen el cerebro) y 14 forman el viscerocráneo (cara)."
+    },
+    "q1": {
+      "q": "La ciudad italiana conocida como 'La Serenísima' o 'la ciudad de los canales' es ___.",
+      "blank": "Venecia",
+      "hints": [
+        "Empieza por V",
+        "Gondolas"
+      ],
+      "exp": "Venecia está construida sobre 118 islas unidas por canales. Fue una de las repúblicas más poderosas del Mediterráneo medieval."
+    },
+    "q2": {
+      "q": "Clasifica: ¿fenómenos meteorológicos?",
+      "cats": [
+        "Precipitación",
+        "Viento"
+      ],
+      "items": [
+        {
+          "n": "Granizo",
+          "c": 0
+        },
+        {
+          "n": "Tornado",
+          "c": 1
+        },
+        {
+          "n": "Nieve",
+          "c": 0
+        },
+        {
+          "n": "Huracán",
+          "c": 1
+        },
+        {
+          "n": "Lluvia",
+          "c": 0
+        },
+        {
+          "n": "Brisa marina",
+          "c": 1
+        }
+      ],
+      "exp": "Precipitaciones: Granizo, Nieve, Lluvia. Fenómenos de viento: Tornado, Huracán, Brisa marina."
+    }
+  },
+  "20260714": {
+    "q0": {
+      "q": "¿Cuál era la moneda de Alemania antes del euro?",
+      "opts": [
+        "Florín",
+        "Schilling",
+        "Marco alemán",
+        "Pfennig"
+      ],
+      "ans": 2,
+      "exp": "El Marco alemán (Deutsche Mark o DM) fue la moneda de Alemania Occidental desde 1948 hasta 2002, cuando fue reemplazado por el euro."
+    },
+    "q1": {
+      "q": "El teorema que establece que en todo triángulo rectángulo el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos fue formulado por ___.",
+      "blank": "Pitágoras",
+      "hints": [
+        "Empieza por P",
+        "Filósofo griego"
+      ],
+      "exp": "El teorema de Pitágoras (a²+b²=c²) fue enunciado por Pitágoras en el siglo VI a.C. Es el teorema más conocido de la geometría."
+    },
+    "q2": {
+      "q": "Clasifica: ¿civilizaciones del mundo antiguo?",
+      "cats": [
+        "Mesopotámica",
+        "Mediterránea"
+      ],
+      "items": [
+        {
+          "n": "Sumeria",
+          "c": 0
+        },
+        {
+          "n": "Roma",
+          "c": 1
+        },
+        {
+          "n": "Babilonia",
+          "c": 0
+        },
+        {
+          "n": "Grecia",
+          "c": 1
+        },
+        {
+          "n": "Asiria",
+          "c": 0
+        },
+        {
+          "n": "Cartago",
+          "c": 1
+        }
+      ],
+      "exp": "Mesopotámicas (entre el Tigris y Éufrates): Sumeria, Babilonia, Asiria. Mediterráneas: Roma, Grecia, Cartago."
+    }
+  },
+  "20260715": {
+    "q0": {
+      "q": "¿Qué pintor holandés cortó parte de su oreja?",
+      "opts": [
+        "Rembrandt",
+        "Vermeer",
+        "Rubens",
+        "Van Gogh"
+      ],
+      "ans": 3,
+      "exp": "Vincent van Gogh se cortó parte de la oreja izquierda en diciembre de 1888, tras una violenta discusión con Paul Gauguin en Arlés."
+    },
+    "q1": {
+      "q": "El nombre del sistema de escritura japonés de origen chino es ___.",
+      "blank": "kanji",
+      "hints": [
+        "Empieza por K",
+        "Caracteres chinos adaptados"
+      ],
+      "exp": "Los kanji son caracteres de origen chino adoptados por el japonés. El japonés también usa hiragana y katakana."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países con acceso al mar Mediterráneo?",
+      "cats": [
+        "Con costa mediterránea",
+        "Sin costa mediterránea"
+      ],
+      "items": [
+        {
+          "n": "Túnez",
+          "c": 0
+        },
+        {
+          "n": "Etiopía",
+          "c": 1
+        },
+        {
+          "n": "Albania",
+          "c": 0
+        },
+        {
+          "n": "Suiza",
+          "c": 1
+        },
+        {
+          "n": "Líbano",
+          "c": 0
+        },
+        {
+          "n": "Luxemburgo",
+          "c": 1
+        }
+      ],
+      "exp": "Mediterráneo: Túnez, Albania, Líbano. Sin costa mediterránea: Etiopía, Suiza, Luxemburgo."
+    }
+  },
+  "20260716": {
+    "q0": {
+      "q": "¿En qué año comenzó la Guerra Fría?",
+      "opts": [
+        "1944",
+        "1945",
+        "1947",
+        "1950"
+      ],
+      "ans": 2,
+      "exp": "La Guerra Fría generalmente se sitúa entre 1947 (Doctrina Truman) y 1991 (disolución de la URSS), aunque sus raíces están en el final de la Segunda Guerra Mundial."
+    },
+    "q1": {
+      "q": "La acción de convertir información en un código secreto se llama ___.",
+      "blank": "cifrado",
+      "hints": [
+        "Empieza por C",
+        "Criptografía"
+      ],
+      "exp": "El cifrado (o encriptación) convierte información legible en un código ilegible sin la clave. Es la base de la ciberseguridad moderna."
+    },
+    "q2": {
+      "q": "Clasifica: ¿continentes por número de países?",
+      "cats": [
+        "Más de 40 países",
+        "Menos de 20 países"
+      ],
+      "items": [
+        {
+          "n": "África",
+          "c": 0
+        },
+        {
+          "n": "Oceanía",
+          "c": 1
+        },
+        {
+          "n": "Asia",
+          "c": 0
+        },
+        {
+          "n": "América del Sur",
+          "c": 1
+        },
+        {
+          "n": "Europa",
+          "c": 0
+        },
+        {
+          "n": "América del Norte",
+          "c": 1
+        }
+      ],
+      "exp": "Más de 40: África (54), Asia (48), Europa (44). Menos de 20: Oceanía (~14), América del Sur (12), América del Norte/Central (~23 —este es debatible)."
+    }
+  },
+  "20260717": {
+    "q0": {
+      "q": "¿Cuál es el deporte nacional de Japón?",
+      "opts": [
+        "Judo",
+        "Karate",
+        "Sumo",
+        "Kendo"
+      ],
+      "ans": 2,
+      "exp": "El sumo es el deporte nacional de Japón. Aunque el béisbol es muy popular, el sumo tiene profundas raíces en la tradición sintoísta."
+    },
+    "q1": {
+      "q": "El político sudafricano que fue encarcelado 27 años y luego presidente de su país fue Nelson ___.",
+      "blank": "Mandela",
+      "hints": [
+        "Empieza por M",
+        "Premio Nobel de la Paz 1993"
+      ],
+      "exp": "Nelson Mandela estuvo preso 27 años por oponerse al apartheid. Fue el primer presidente negro de Sudáfrica (1994-1999) y Premio Nobel de la Paz."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de triángulo por sus lados?",
+      "cats": [
+        "Por lados iguales",
+        "Por ningún lado igual"
+      ],
+      "items": [
+        {
+          "n": "Equilátero (3 iguales)",
+          "c": 0
+        },
+        {
+          "n": "Escaleno",
+          "c": 1
+        },
+        {
+          "n": "Isósceles (2 iguales)",
+          "c": 0
+        },
+        {
+          "n": "Acutángulo",
+          "c": 1
+        },
+        {
+          "n": "Equilátero",
+          "c": 0
+        },
+        {
+          "n": "Obtusángulo",
+          "c": 1
+        }
+      ],
+      "exp": "Por lados: Equilátero (3 iguales), Isósceles (2 iguales), Escaleno (ninguno igual). Acutángulo y Obtusángulo son clasificaciones por ángulos, no por lados."
+    }
+  },
+  "20260718": {
+    "q0": {
+      "q": "¿Cuántos huesos tiene la columna vertebral humana?",
+      "opts": [
+        "24",
+        "26",
+        "33",
+        "36"
+      ],
+      "ans": 2,
+      "exp": "La columna vertebral tiene 33 vértebras: 7 cervicales, 12 torácicas, 5 lumbares, 5 sacras (fusionadas) y 4 coccígeas (fusionadas)."
+    },
+    "q1": {
+      "q": "El instrumento de viento madera que tiene una caña doble y suena grave es el ___.",
+      "blank": "fagot",
+      "hints": [
+        "Empieza por F",
+        "Orquesta sinfónica"
+      ],
+      "exp": "El fagot es un instrumento de viento-madera de doble caña que produce sonidos graves. Es el más grande de los instrumentos de su familia."
+    },
+    "q2": {
+      "q": "Clasifica: ¿conquistas del Imperio Romano?",
+      "cats": [
+        "Conquistado por Roma",
+        "Nunca conquistado por Roma"
+      ],
+      "items": [
+        {
+          "n": "Britania",
+          "c": 0
+        },
+        {
+          "n": "Persia",
+          "c": 1
+        },
+        {
+          "n": "Galia",
+          "c": 0
+        },
+        {
+          "n": "China",
+          "c": 1
+        },
+        {
+          "n": "Hispania",
+          "c": 0
+        },
+        {
+          "n": "América",
+          "c": 1
+        }
+      ],
+      "exp": "Conquistado por Roma: Britania (hoy UK), Galia (Francia), Hispania (España). Nunca conquistado: Persia, China, América."
+    }
+  },
+  "20260719": {
+    "q0": {
+      "q": "¿Qué nutriente es el principal combustible del cerebro?",
+      "opts": [
+        "Proteínas",
+        "Grasas",
+        "Glucosa",
+        "Vitaminas"
+      ],
+      "ans": 2,
+      "exp": "El cerebro consume principalmente glucosa (azúcar) como combustible. Aunque representa el 2% del peso corporal, consume el 20% de la glucosa."
+    },
+    "q1": {
+      "q": "La cumbre más alta de los Pirineos es el pico ___.",
+      "blank": "Aneto",
+      "hints": [
+        "Empieza por A",
+        "3.404 metros"
+      ],
+      "exp": "El pico Aneto (3.404 m) es la cima más alta de los Pirineos, situada en Huesca, Aragón. Es también la más alta de España excluyendo Canarias."
+    },
+    "q2": {
+      "q": "Clasifica: ¿épocas de la historia del arte?",
+      "cats": [
+        "Antes del siglo XV",
+        "Del siglo XV en adelante"
+      ],
+      "items": [
+        {
+          "n": "Arte románico",
+          "c": 0
+        },
+        {
+          "n": "Renacimiento",
+          "c": 1
+        },
+        {
+          "n": "Arte gótico",
+          "c": 0
+        },
+        {
+          "n": "Barroco",
+          "c": 1
+        },
+        {
+          "n": "Arte paleocristiano",
+          "c": 0
+        },
+        {
+          "n": "Neoclasicismo",
+          "c": 1
+        }
+      ],
+      "exp": "Antes del XV: Arte románico (s.XI-XII), Gótico (s.XII-XV), Paleocristiano (s.I-VI). Del XV en adelante: Renacimiento, Barroco, Neoclasicismo."
+    }
+  },
+  "20260720": {
+    "q0": {
+      "q": "¿Cuántas veces ha ganado Alemania el Mundial de Fútbol Masculino?",
+      "opts": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "ans": 2,
+      "exp": "Alemania ha ganado 4 Mundiales: 1954, 1974, 1990 y 2014. Contando como Alemania Occidental en los primeros tres."
+    },
+    "q1": {
+      "q": "La diosa griega de la sabiduría era ___.",
+      "blank": "Atenea",
+      "hints": [
+        "Empieza por A",
+        "Búho como símbolo"
+      ],
+      "exp": "Atenea era la diosa griega de la sabiduría, la guerra estratégica y las artes. Su equivalente romana era Minerva. El búho era su animal simbólico."
+    },
+    "q2": {
+      "q": "Clasifica: ¿elementos de la tabla periódica en el grupo de los gases nobles?",
+      "cats": [
+        "Gas noble",
+        "No es gas noble"
+      ],
+      "items": [
+        {
+          "n": "Helio",
+          "c": 0
+        },
+        {
+          "n": "Cloro",
+          "c": 1
+        },
+        {
+          "n": "Argón",
+          "c": 0
+        },
+        {
+          "n": "Flúor",
+          "c": 1
+        },
+        {
+          "n": "Neón",
+          "c": 0
+        },
+        {
+          "n": "Hidrógeno",
+          "c": 1
+        }
+      ],
+      "exp": "Gases nobles (grupo 18): Helio, Argón, Neón (y también Kriptón, Xenón, Radón). No son gases nobles: Cloro, Flúor (halógenos), Hidrógeno."
+    }
+  },
+  "20260721": {
+    "q0": {
+      "q": "¿Cuál es el lago más grande del mundo por superficie?",
+      "opts": [
+        "Lago Baikal",
+        "Mar Caspio",
+        "Lago Victoria",
+        "Lago Superior"
+      ],
+      "ans": 1,
+      "exp": "El Mar Caspio es el lago más grande del mundo con 371.000 km², aunque se debate si es un lago o un mar interior. El Lago Superior es el más grande de agua dulce."
+    },
+    "q1": {
+      "q": "El título de la primera novela de Gabriel García Márquez fue «La hojarasca», publicada en ___.",
+      "blank": "1955",
+      "hints": [
+        "_ 9 5 _",
+        "Año de mitad del siglo XX"
+      ],
+      "exp": "García Márquez publicó La hojarasca en 1955, cuando tenía 28 años. Es su primera novela, aunque Cien años de soledad (1967) es su obra maestra."
+    },
+    "q2": {
+      "q": "Clasifica: ¿tipos de mapas por su función?",
+      "cats": [
+        "Mapa temático",
+        "Mapa topográfico"
+      ],
+      "items": [
+        {
+          "n": "Mapa político",
+          "c": 0
+        },
+        {
+          "n": "Mapa de relieve",
+          "c": 1
+        },
+        {
+          "n": "Mapa climático",
+          "c": 0
+        },
+        {
+          "n": "Mapa de curvas de nivel",
+          "c": 1
+        },
+        {
+          "n": "Mapa económico",
+          "c": 0
+        },
+        {
+          "n": "Mapa hipsométrico",
+          "c": 1
+        }
+      ],
+      "exp": "Temáticos (representan un tema): Político, Climático, Económico. Topográficos (representan el terreno): Relieve, Curvas de nivel, Hipsométrico."
+    }
+  },
+  "20260722": {
+    "q0": {
+      "q": "¿Cuánto tiempo tarda la luz del Sol en llegar a la Tierra?",
+      "opts": [
+        "1 minuto",
+        "8 minutos",
+        "20 minutos",
+        "1 hora"
+      ],
+      "ans": 1,
+      "exp": "La luz del Sol tarda aproximadamente 8 minutos y 20 segundos en recorrer los 150 millones de km que separan el Sol de la Tierra."
+    },
+    "q1": {
+      "q": "El autor de los Episodios Nacionales, novelas históricas sobre la España del siglo XIX, fue Benito Pérez ___.",
+      "blank": "Galdós",
+      "hints": [
+        "Empieza por G",
+        "Canario, siglo XIX"
+      ],
+      "exp": "Benito Pérez Galdós (1843-1920) es el mayor novelista español del siglo XIX. Escribió 46 Episodios Nacionales y obras como Fortunata y Jacinta."
+    },
+    "q2": {
+      "q": "Clasifica: ¿partes del aparato digestivo en orden?",
+      "cats": [
+        "Primera mitad (alta)",
+        "Segunda mitad (baja)"
+      ],
+      "items": [
+        {
+          "n": "Boca",
+          "c": 0
+        },
+        {
+          "n": "Intestino grueso",
+          "c": 1
+        },
+        {
+          "n": "Esófago",
+          "c": 0
+        },
+        {
+          "n": "Intestino delgado",
+          "c": 1
+        },
+        {
+          "n": "Estómago",
+          "c": 0
+        },
+        {
+          "n": "Recto",
+          "c": 1
+        }
+      ],
+      "exp": "Primera mitad (alta): Boca, Esófago, Estómago. Segunda mitad (baja): Intestino delgado, Intestino grueso, Recto."
+    }
+  },
+  "20260723": {
+    "q0": {
+      "q": "¿Qué país tiene la mayor extensión costera del mundo?",
+      "opts": [
+        "Noruega",
+        "Australia",
+        "Rusia",
+        "Canadá"
+      ],
+      "ans": 3,
+      "exp": "Canadá tiene la línea costera más larga del mundo, con más de 200.000 km incluyendo sus islas árticas."
+    },
+    "q1": {
+      "q": "El autor de «Cien años de soledad» fue Gabriel García ___.",
+      "blank": "Márquez",
+      "hints": [
+        "Empieza por M",
+        "Premio Nobel colombiano"
+      ],
+      "exp": "Gabriel García Márquez publicó Cien años de soledad en 1967 y ganó el Premio Nobel de Literatura en 1982."
+    },
+    "q2": {
+      "q": "Ordena estos imperios de mayor a menor duración aproximada:",
+      "type": "order",
+      "posLabels": [
+        "1º (más largo)",
+        "2º",
+        "3º",
+        "4º"
+      ],
+      "items": [
+        {
+          "n": "Imperio Romano",
+          "pos": 0
+        },
+        {
+          "n": "Imperio Otomano",
+          "pos": 1
+        },
+        {
+          "n": "Imperio Mongol",
+          "pos": 2
+        },
+        {
+          "n": "Imperio Napoleónico",
+          "pos": 3
+        }
+      ],
+      "exp": "Romano (~500 años) · Otomano (~600 años, técnicamente más largo) · Mongol (~150 años) · Napoleónico (~15 años)."
+    }
+  },
+  "20260724": {
+    "q0": {
+      "q": "¿Cuántos lados tiene un dodecaedro?",
+      "opts": [
+        "10",
+        "12",
+        "14",
+        "20"
+      ],
+      "ans": 1,
+      "exp": "Un dodecaedro regular tiene 12 caras pentagonales, 20 vértices y 30 aristas. Es uno de los cinco sólidos platónicos."
+    },
+    "q1": {
+      "q": "La corriente oceánica que modera el clima de Europa se llama corriente del ___.",
+      "blank": "Golfo",
+      "hints": [
+        "Empieza por G",
+        "Del Golfo de México"
+      ],
+      "exp": "La Corriente del Golfo transporta agua cálida del Golfo de México al norte del Atlántico."
+    },
+    "q2": {
+      "q": "Clasifica: ¿filósofos griegos o romanos?",
+      "cats": [
+        "Griego",
+        "Romano"
+      ],
+      "items": [
+        {
+          "n": "Sócrates",
+          "c": 0
+        },
+        {
+          "n": "Cicerón",
+          "c": 1
+        },
+        {
+          "n": "Aristóteles",
+          "c": 0
+        },
+        {
+          "n": "Marco Aurelio",
+          "c": 1
+        },
+        {
+          "n": "Platón",
+          "c": 0
+        },
+        {
+          "n": "Séneca",
+          "c": 1
+        }
+      ],
+      "exp": "Griegos: Sócrates, Aristóteles, Platón. Romanos: Cicerón, Marco Aurelio, Séneca."
+    }
+  },
+  "20260725": {
+    "q0": {
+      "q": "¿Qué instrumento musical tiene exactamente 88 teclas?",
+      "opts": [
+        "Órgano",
+        "Acordeón",
+        "Piano",
+        "Clavicémbalo"
+      ],
+      "ans": 2,
+      "exp": "Un piano estándar tiene 88 teclas: 52 blancas y 36 negras, cubriendo 7 octavas completas."
+    },
+    "q1": {
+      "q": "El proceso por el que una oruga se convierte en mariposa se llama ___.",
+      "blank": "metamorfosis",
+      "hints": [
+        "Empieza por M",
+        "Transformación completa"
+      ],
+      "exp": "La metamorfosis completa incluye cuatro etapas: huevo, larva, pupa e imago (adulto)."
+    },
+    "q2": {
+      "q": "Clasifica: ¿energías renovables o no renovables?",
+      "cats": [
+        "Renovable",
+        "No renovable"
+      ],
+      "items": [
+        {
+          "n": "Solar",
+          "c": 0
+        },
+        {
+          "n": "Carbón",
+          "c": 1
+        },
+        {
+          "n": "Eólica",
+          "c": 0
+        },
+        {
+          "n": "Petróleo",
+          "c": 1
+        },
+        {
+          "n": "Hidroeléctrica",
+          "c": 0
+        },
+        {
+          "n": "Gas natural",
+          "c": 1
+        }
+      ],
+      "exp": "Renovables: Solar, Eólica, Hidroeléctrica. No renovables: Carbón, Petróleo, Gas natural."
+    }
+  },
+  "20260726": {
+    "q0": {
+      "q": "¿En qué ciudad se firmó la Declaración de Independencia de EE.UU.?",
+      "opts": [
+        "Boston",
+        "Nueva York",
+        "Washington",
+        "Filadelfia"
+      ],
+      "ans": 3,
+      "exp": "La Declaración de Independencia fue firmada en Filadelfia el 4 de julio de 1776."
+    },
+    "q1": {
+      "q": "La ley de la gravitación universal fue formulada por Isaac ___.",
+      "blank": "Newton",
+      "hints": [
+        "Empieza por N",
+        "Inglés del siglo XVII"
+      ],
+      "exp": "Isaac Newton formuló la gravitación universal en 1687 en su Principia Mathematica."
+    },
+    "q2": {
+      "q": "Ordena estos planetas de mayor a menor tamaño:",
+      "type": "order",
+      "posLabels": [
+        "1º (mayor)",
+        "2º",
+        "3º",
+        "4º"
+      ],
+      "items": [
+        {
+          "n": "Júpiter",
+          "pos": 0
+        },
+        {
+          "n": "Saturno",
+          "pos": 1
+        },
+        {
+          "n": "Neptuno",
+          "pos": 2
+        },
+        {
+          "n": "Tierra",
+          "pos": 3
+        }
+      ],
+      "exp": "Júpiter (142.984 km) · Saturno (120.536 km) · Neptuno (49.244 km) · Tierra (12.742 km)."
+    }
+  },
+  "20260727": {
+    "q0": {
+      "q": "¿Cuál es la capital ejecutiva de Sudáfrica?",
+      "opts": [
+        "Ciudad del Cabo",
+        "Johannesburgo",
+        "Pretoria",
+        "Durban"
+      ],
+      "ans": 2,
+      "exp": "Sudáfrica tiene tres capitales: Pretoria (ejecutiva), Ciudad del Cabo (legislativa) y Bloemfontein (judicial)."
+    },
+    "q1": {
+      "q": "El elemento químico cuyo símbolo es Fe es el ___.",
+      "blank": "hierro",
+      "hints": [
+        "Empieza por H",
+        "Del latín ferrum"
+      ],
+      "exp": "Fe viene del latín ferrum. El hierro es el metal más usado en la industria y el más abundante en el núcleo terrestre."
+    },
+    "q2": {
+      "q": "Clasifica: ¿obras de Da Vinci o de Miguel Ángel?",
+      "cats": [
+        "Da Vinci",
+        "Miguel Ángel"
+      ],
+      "items": [
+        {
+          "n": "La Gioconda",
+          "c": 0
+        },
+        {
+          "n": "El David",
+          "c": 1
+        },
+        {
+          "n": "La Última Cena",
+          "c": 0
+        },
+        {
+          "n": "La Pietà",
+          "c": 1
+        },
+        {
+          "n": "La Virgen de las Rocas",
+          "c": 0
+        },
+        {
+          "n": "La Creación de Adán",
+          "c": 1
+        }
+      ],
+      "exp": "Da Vinci: La Gioconda, La Última Cena, La Virgen de las Rocas. Miguel Ángel: El David, La Pietà, La Creación de Adán."
+    }
+  },
+  "20260728": {
+    "q0": {
+      "q": "¿Qué gas compone aproximadamente el 78% del aire?",
+      "opts": [
+        "Oxígeno",
+        "Argón",
+        "CO2",
+        "Nitrógeno"
+      ],
+      "ans": 3,
+      "exp": "El nitrógeno es el gas más abundante en la atmósfera, con un 78%. El oxígeno representa el 21%."
+    },
+    "q1": {
+      "q": "El río más largo de Europa es el ___.",
+      "blank": "Volga",
+      "hints": [
+        "Empieza por V",
+        "Desemboca en el Caspio"
+      ],
+      "exp": "El Volga, con 3.531 km, es el río más largo de Europa y desemboca en el mar Caspio."
+    },
+    "q2": {
+      "q": "Clasifica: ¿capitales de América del Sur o de América Central?",
+      "cats": [
+        "América del Sur",
+        "América Central"
+      ],
+      "items": [
+        {
+          "n": "Lima",
+          "c": 0
+        },
+        {
+          "n": "San José",
+          "c": 1
+        },
+        {
+          "n": "Bogotá",
+          "c": 0
+        },
+        {
+          "n": "Ciudad de Guatemala",
+          "c": 1
+        },
+        {
+          "n": "Buenos Aires",
+          "c": 0
+        },
+        {
+          "n": "Managua",
+          "c": 1
+        }
+      ],
+      "exp": "Sudamérica: Lima, Bogotá, Buenos Aires. Centroamérica: San José, Ciudad de Guatemala, Managua."
+    }
+  },
+  "20260729": {
+    "q0": {
+      "q": "¿En qué año se inauguró la Torre Eiffel?",
+      "opts": [
+        "1879",
+        "1885",
+        "1889",
+        "1895"
+      ],
+      "ans": 2,
+      "exp": "La Torre Eiffel se inauguró en 1889 para la Exposición Universal de París, diseñada por Gustave Eiffel."
+    },
+    "q1": {
+      "q": "El inventor del teléfono fue Alexander Graham ___.",
+      "blank": "Bell",
+      "hints": [
+        "Empieza por B",
+        "Escocés-estadounidense"
+      ],
+      "exp": "Alexander Graham Bell patentó el teléfono en 1876. Su primer mensaje fue: 'Sr. Watson, venga aquí.'"
+    },
+    "q2": {
+      "q": "Clasifica: ¿elementos químicos metales o no metales?",
+      "cats": [
+        "Metal",
+        "No metal"
+      ],
+      "items": [
+        {
+          "n": "Hierro",
+          "c": 0
+        },
+        {
+          "n": "Oxígeno",
+          "c": 1
+        },
+        {
+          "n": "Cobre",
+          "c": 0
+        },
+        {
+          "n": "Nitrógeno",
+          "c": 1
+        },
+        {
+          "n": "Zinc",
+          "c": 0
+        },
+        {
+          "n": "Cloro",
+          "c": 1
+        }
+      ],
+      "exp": "Metales: Hierro, Cobre, Zinc. No metales: Oxígeno, Nitrógeno, Cloro."
+    }
+  },
+  "20260730": {
+    "q0": {
+      "q": "¿Cuántas semanas tiene un año?",
+      "opts": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "ans": 2,
+      "exp": "Un año tiene 52 semanas y 1 día. 365 ÷ 7 = 52,14 semanas."
+    },
+    "q1": {
+      "q": "La obra maestra de Dante Alighieri se llama La Divina ___.",
+      "blank": "Comedia",
+      "hints": [
+        "Empieza por C",
+        "Infierno, Purgatorio, Paraíso"
+      ],
+      "exp": "La Divina Comedia (1304-1321) narra el viaje de Dante por el Infierno, el Purgatorio y el Paraíso."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de habla portuguesa o francesa?",
+      "cats": [
+        "Habla portuguesa",
+        "Habla francesa"
+      ],
+      "items": [
+        {
+          "n": "Brasil",
+          "c": 0
+        },
+        {
+          "n": "Senegal",
+          "c": 1
+        },
+        {
+          "n": "Angola",
+          "c": 0
+        },
+        {
+          "n": "Bélgica",
+          "c": 1
+        },
+        {
+          "n": "Mozambique",
+          "c": 0
+        },
+        {
+          "n": "Costa de Marfil",
+          "c": 1
+        }
+      ],
+      "exp": "Portuguesa: Brasil, Angola, Mozambique. Francesa: Senegal, Bélgica, Costa de Marfil."
+    }
+  },
+  "20260731": {
+    "q0": {
+      "q": "¿Qué océanos bañan las costas de España?",
+      "opts": [
+        "Solo el Mediterráneo",
+        "Solo el Atlántico",
+        "Atlántico y Mediterráneo",
+        "Pacífico y Atlántico"
+      ],
+      "ans": 2,
+      "exp": "España está bañada por el Atlántico (norte y suroeste) y el Mediterráneo (este y sur). El estrecho de Gibraltar los une."
+    },
+    "q1": {
+      "q": "El proceso de transformación por microorganismos que hace el pan y el vino se llama ___.",
+      "blank": "fermentación",
+      "hints": [
+        "Empieza por F",
+        "Louis Pasteur la estudió"
+      ],
+      "exp": "La fermentación produce vino, cerveza, pan, yogur y queso. Fue estudiada por Pasteur en el siglo XIX."
+    },
+    "q2": {
+      "q": "Ordena de más antigua a más reciente estas invenciones:",
+      "type": "order",
+      "posLabels": [
+        "1ª (más antigua)",
+        "2ª",
+        "3ª",
+        "4ª"
+      ],
+      "items": [
+        {
+          "n": "Imprenta",
+          "pos": 0
+        },
+        {
+          "n": "Máquina de vapor",
+          "pos": 1
+        },
+        {
+          "n": "Teléfono",
+          "pos": 2
+        },
+        {
+          "n": "Internet",
+          "pos": 3
+        }
+      ],
+      "exp": "Imprenta (~1450) · Máquina de vapor (1769) · Teléfono (1876) · Internet/WWW (1991)."
+    }
+  },
+  "20260801": {
+    "q0": {
+      "q": "¿Cuál es la montaña más alta de los Andes?",
+      "opts": [
+        "Chimborazo",
+        "Monte Roraima",
+        "Aconcagua",
+        "Huascarán"
+      ],
+      "ans": 2,
+      "exp": "El Aconcagua, con 6.961 m, es la montaña más alta de los Andes y del hemisferio occidental. Está en Argentina."
+    },
+    "q1": {
+      "q": "La poeta chilena que ganó el Nobel de Literatura en 1945 fue Gabriela ___.",
+      "blank": "Mistral",
+      "hints": [
+        "Empieza por M",
+        "Primera latinoamericana Nobel"
+      ],
+      "exp": "Gabriela Mistral fue la primera latinoamericana en ganar el Nobel (1945). Su nombre real era Lucila Godoy Alcayaga."
+    },
+    "q2": {
+      "q": "Clasifica: ¿animales que ponen huevos o de parto vivo?",
+      "cats": [
+        "Pone huevos",
+        "Parto vivo"
+      ],
+      "items": [
+        {
+          "n": "Delfín",
+          "c": 1
+        },
+        {
+          "n": "Cocodrilo",
+          "c": 0
+        },
+        {
+          "n": "Murciélago",
+          "c": 1
+        },
+        {
+          "n": "Tortuga",
+          "c": 0
+        },
+        {
+          "n": "Tiburón ballena",
+          "c": 1
+        },
+        {
+          "n": "Pingüino",
+          "c": 0
+        }
+      ],
+      "exp": "Parto vivo: Delfín, Murciélago, Tiburón ballena. Huevos: Cocodrilo, Tortuga, Pingüino."
+    }
+  },
+  "20260802": {
+    "q0": {
+      "q": "¿Quién escribió 'La Odisea'?",
+      "opts": [
+        "Virgilio",
+        "Sófocles",
+        "Eurípides",
+        "Homero"
+      ],
+      "ans": 3,
+      "exp": "La Odisea, atribuida a Homero, narra el regreso de Ulises a Ítaca tras la Guerra de Troya. Data del siglo VIII a.C."
+    },
+    "q1": {
+      "q": "El símbolo químico del oro es ___.",
+      "blank": "Au",
+      "hints": [
+        "2 letras",
+        "Del latín aurum"
+      ],
+      "exp": "Au viene del latín aurum. El oro tiene número atómico 79 y ha sido uno de los metales más valorados de la historia."
+    },
+    "q2": {
+      "q": "Clasifica: ¿deportes de equipo o individuales?",
+      "cats": [
+        "Equipo",
+        "Individual"
+      ],
+      "items": [
+        {
+          "n": "Tenis",
+          "c": 1
+        },
+        {
+          "n": "Fútbol",
+          "c": 0
+        },
+        {
+          "n": "Natación",
+          "c": 1
+        },
+        {
+          "n": "Rugby",
+          "c": 0
+        },
+        {
+          "n": "Atletismo",
+          "c": 1
+        },
+        {
+          "n": "Baloncesto",
+          "c": 0
+        }
+      ],
+      "exp": "Equipo: Fútbol, Rugby, Baloncesto. Individual: Tenis (salvo dobles), Natación, Atletismo."
+    }
+  },
+  "20260803": {
+    "q0": {
+      "q": "¿Qué ciudad albergó los Juegos Olímpicos de verano de 2024?",
+      "opts": [
+        "Los Ángeles",
+        "Brisbane",
+        "Tokio",
+        "París"
+      ],
+      "ans": 3,
+      "exp": "París acogió los JJ.OO. de 2024, exactamente 100 años después de haberlos organizado en 1924."
+    },
+    "q1": {
+      "q": "La famosa novela de Tolstói sobre la invasión napoleónica se llama Guerra y ___.",
+      "blank": "Paz",
+      "hints": [
+        "Empieza por P",
+        "Antónimo de guerra"
+      ],
+      "exp": "Guerra y Paz (1869) de León Tolstói es considerada una de las novelas más grandes jamás escritas."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países con más o menos de 100 millones de habitantes?",
+      "cats": [
+        "Más de 100M hab.",
+        "Menos de 100M hab."
+      ],
+      "items": [
+        {
+          "n": "Indonesia",
+          "c": 0
+        },
+        {
+          "n": "Argentina",
+          "c": 1
+        },
+        {
+          "n": "Nigeria",
+          "c": 0
+        },
+        {
+          "n": "España",
+          "c": 1
+        },
+        {
+          "n": "Bangladesh",
+          "c": 0
+        },
+        {
+          "n": "Canadá",
+          "c": 1
+        }
+      ],
+      "exp": "Más de 100M: Indonesia (~277M), Nigeria (~220M), Bangladesh (~170M). Menos: Argentina (~46M), España (~48M), Canadá (~39M)."
+    }
+  },
+  "20260804": {
+    "q0": {
+      "q": "¿Qué glándula produce la insulina?",
+      "opts": [
+        "Hígado",
+        "Tiroides",
+        "Páncreas",
+        "Riñón"
+      ],
+      "ans": 2,
+      "exp": "El páncreas produce insulina en las células beta de los islotes de Langerhans, regulando la glucosa en sangre."
+    },
+    "q1": {
+      "q": "El arquitecto catalán que diseñó la Sagrada Família fue Antoni ___.",
+      "blank": "Gaudí",
+      "hints": [
+        "Empieza por G",
+        "Modernismo catalán"
+      ],
+      "exp": "Antoni Gaudí (1852-1926) dedicó 43 años a la Sagrada Família. Murió atropellado por un tranvía en 1926."
+    },
+    "q2": {
+      "q": "Ordena estos eventos históricos del más antiguo al más reciente:",
+      "type": "order",
+      "posLabels": [
+        "1º (más antiguo)",
+        "2º",
+        "3º",
+        "4º"
+      ],
+      "items": [
+        {
+          "n": "Caída del Imperio Romano de Occidente",
+          "pos": 0
+        },
+        {
+          "n": "Descubrimiento de América",
+          "pos": 1
+        },
+        {
+          "n": "Revolución Francesa",
+          "pos": 2
+        },
+        {
+          "n": "Primera Guerra Mundial",
+          "pos": 3
+        }
+      ],
+      "exp": "Caída Roma (476) · Descubrimiento de América (1492) · Revolución Francesa (1789) · Primera Guerra Mundial (1914)."
+    }
+  },
+  "20260805": {
+    "q0": {
+      "q": "¿Cuántos estados tiene Brasil?",
+      "opts": [
+        "22",
+        "25",
+        "26",
+        "28"
+      ],
+      "ans": 2,
+      "exp": "Brasil tiene 26 estados y 1 Distrito Federal (Brasilia). Es el único país de Sudamérica con portugués como lengua oficial."
+    },
+    "q1": {
+      "q": "La escritura jeroglífica era usada por los antiguos ___.",
+      "blank": "egipcios",
+      "hints": [
+        "Empieza por E",
+        "Civilización del Nilo"
+      ],
+      "exp": "Los jeroglíficos se usaron desde ~3200 a.C. Champollion los descifró en 1822 gracias a la Piedra Roseta."
+    },
+    "q2": {
+      "q": "Clasifica: ¿mares o lagos?",
+      "cats": [
+        "Mar",
+        "Lago"
+      ],
+      "items": [
+        {
+          "n": "Caspio",
+          "c": 1
+        },
+        {
+          "n": "Mediterráneo",
+          "c": 0
+        },
+        {
+          "n": "Titicaca",
+          "c": 1
+        },
+        {
+          "n": "Caribe",
+          "c": 0
+        },
+        {
+          "n": "Baikal",
+          "c": 1
+        },
+        {
+          "n": "Rojo",
+          "c": 0
+        }
+      ],
+      "exp": "Mares: Mediterráneo, Caribe, Mar Rojo. Lagos: Caspio (el más grande del mundo es técnicamente un lago), Titicaca, Baikal."
+    }
+  },
+  "20260806": {
+    "q0": {
+      "q": "¿Qué país tiene más volcanes activos del mundo?",
+      "opts": [
+        "Japón",
+        "México",
+        "Chile",
+        "Indonesia"
+      ],
+      "ans": 3,
+      "exp": "Indonesia tiene más de 130 volcanes activos por estar en el Anillo de Fuego del Pacífico."
+    },
+    "q1": {
+      "q": "El compositor de «Las cuatro estaciones» fue Antonio ___.",
+      "blank": "Vivaldi",
+      "hints": [
+        "Empieza por V",
+        "Barroco italiano"
+      ],
+      "exp": "Antonio Vivaldi compuso Las cuatro estaciones hacia 1723: cuatro conciertos para violín que representan las estaciones."
+    },
+    "q2": {
+      "q": "Clasifica: ¿inventos del siglo XIX o del siglo XX?",
+      "cats": [
+        "Siglo XIX",
+        "Siglo XX"
+      ],
+      "items": [
+        {
+          "n": "Bombilla eléctrica",
+          "c": 0
+        },
+        {
+          "n": "Televisión",
+          "c": 1
+        },
+        {
+          "n": "Teléfono",
+          "c": 0
+        },
+        {
+          "n": "Penicilina",
+          "c": 1
+        },
+        {
+          "n": "Fotografía",
+          "c": 0
+        },
+        {
+          "n": "Internet",
+          "c": 1
+        }
+      ],
+      "exp": "Siglo XIX: Bombilla (1879), Teléfono (1876), Fotografía (1839). Siglo XX: Televisión (1926), Penicilina (1928), Internet (1991)."
+    }
+  },
+  "20260807": {
+    "q0": {
+      "q": "¿Cuál es la capital de Nueva Zelanda?",
+      "opts": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "ans": 1,
+      "exp": "Wellington es la capital de Nueva Zelanda desde 1865. Auckland es más grande pero Wellington es la capital oficial."
+    },
+    "q1": {
+      "q": "El famoso cuadro de Edvard Munch con una figura angustiada se llama El ___.",
+      "blank": "Grito",
+      "hints": [
+        "Empieza por G",
+        "Expresionismo noruego"
+      ],
+      "exp": "El Grito (1893) de Edvard Munch es una de las obras más reconocibles del arte occidental. Existen cuatro versiones."
+    },
+    "q2": {
+      "q": "Ordena estos compositores por año de nacimiento, del más antiguo al más reciente:",
+      "type": "order",
+      "posLabels": [
+        "1º (más antiguo)",
+        "2º",
+        "3º",
+        "4º"
+      ],
+      "items": [
+        {
+          "n": "Bach",
+          "pos": 0
+        },
+        {
+          "n": "Mozart",
+          "pos": 1
+        },
+        {
+          "n": "Beethoven",
+          "pos": 2
+        },
+        {
+          "n": "Chopin",
+          "pos": 3
+        }
+      ],
+      "exp": "Bach (1685) · Mozart (1756) · Beethoven (1770) · Chopin (1810)."
+    }
+  },
+  "20260808": {
+    "q0": {
+      "q": "¿Qué país tiene la mayor reserva de petróleo del mundo?",
+      "opts": [
+        "Arabia Saudí",
+        "Rusia",
+        "Irak",
+        "Venezuela"
+      ],
+      "ans": 3,
+      "exp": "Venezuela tiene las mayores reservas de petróleo probadas (~300.000 millones de barriles), aunque Arabia Saudí produce más."
+    },
+    "q1": {
+      "q": "La novela «Orgullo y prejuicio» fue escrita por Jane ___.",
+      "blank": "Austen",
+      "hints": [
+        "Empieza por A",
+        "Escritora inglesa del XIX"
+      ],
+      "exp": "Jane Austen publicó Orgullo y Prejuicio en 1813. Es una de las novelas más leídas en inglés."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países de la Unión Europea o fuera de ella?",
+      "cats": [
+        "En la UE",
+        "Fuera de la UE"
+      ],
+      "items": [
+        {
+          "n": "Noruega",
+          "c": 1
+        },
+        {
+          "n": "Polonia",
+          "c": 0
+        },
+        {
+          "n": "Suiza",
+          "c": 1
+        },
+        {
+          "n": "Portugal",
+          "c": 0
+        },
+        {
+          "n": "Turquía",
+          "c": 1
+        },
+        {
+          "n": "Rumanía",
+          "c": 0
+        }
+      ],
+      "exp": "En la UE: Polonia, Portugal, Rumanía. Fuera: Noruega (EEE), Suiza (acuerdos bilaterales), Turquía (candidato)."
+    }
+  },
+  "20260809": {
+    "q0": {
+      "q": "¿Cuál es el animal terrestre más rápido?",
+      "opts": [
+        "León",
+        "Guepardo",
+        "Pronghorn",
+        "Caballo"
+      ],
+      "ans": 1,
+      "exp": "El guepardo puede alcanzar 112 km/h en sprints cortos, siendo el animal terrestre más rápido del mundo."
+    },
+    "q1": {
+      "q": "El famoso pintor surrealista español que vivió en Cadaqués fue Salvador ___.",
+      "blank": "Dalí",
+      "hints": [
+        "Empieza por D",
+        "Bigote icónico"
+      ],
+      "exp": "Salvador Dalí (1904-1989) nació en Figueres y vivió en Port Lligat (Cadaqués). Sus relojes blandos son sus obras más icónicas."
+    },
+    "q2": {
+      "q": "Clasifica: ¿huesos del esqueleto axial o apendicular?",
+      "cats": [
+        "Axial",
+        "Apendicular"
+      ],
+      "items": [
+        {
+          "n": "Costillas",
+          "c": 0
+        },
+        {
+          "n": "Fémur",
+          "c": 1
+        },
+        {
+          "n": "Vértebra",
+          "c": 0
+        },
+        {
+          "n": "Húmero",
+          "c": 1
+        },
+        {
+          "n": "Cráneo",
+          "c": 0
+        },
+        {
+          "n": "Tibia",
+          "c": 1
+        }
+      ],
+      "exp": "Axial: Costillas, Vértebra, Cráneo. Apendicular (extremidades): Fémur, Húmero, Tibia."
+    }
+  },
+  "20260810": {
+    "q0": {
+      "q": "¿En qué siglo vivió Miguel de Cervantes?",
+      "opts": [
+        "XIV",
+        "XV",
+        "XVI",
+        "XVII"
+      ],
+      "ans": 2,
+      "exp": "Miguel de Cervantes (1547-1616) vivió en el siglo XVI. Publicó la primera parte del Quijote en 1605."
+    },
+    "q1": {
+      "q": "La capital de Japón es ___.",
+      "blank": "Tokio",
+      "hints": [
+        "Empieza por T",
+        "Mayor metrópolis del mundo"
+      ],
+      "exp": "Tokio es capital de Japón desde 1869 y la metrópolis más poblada del mundo, con más de 37 millones de habitantes."
+    },
+    "q2": {
+      "q": "Clasifica: ¿países que lucharon del lado aliado o del eje en la Segunda Guerra Mundial?",
+      "cats": [
+        "Aliados",
+        "Eje"
+      ],
+      "items": [
+        {
+          "n": "Reino Unido",
+          "c": 0
+        },
+        {
+          "n": "Japón",
+          "c": 1
+        },
+        {
+          "n": "URSS",
+          "c": 0
+        },
+        {
+          "n": "Italia",
+          "c": 1
+        },
+        {
+          "n": "EE.UU.",
+          "c": 0
+        },
+        {
+          "n": "Alemania",
+          "c": 1
+        }
+      ],
+      "exp": "Aliados: Reino Unido, URSS, EE.UU. Eje: Japón, Italia, Alemania."
+    }
+  },
+  "20260811": {
+    "q0": {
+      "q": "¿Cuántos huesos tiene la mano humana?",
+      "opts": [
+        "22",
+        "24",
+        "27",
+        "30"
+      ],
+      "ans": 2,
+      "exp": "La mano humana tiene 27 huesos: 8 carpianos, 5 metacarpianos y 14 falanges."
+    },
+    "q1": {
+      "q": "La enfermedad causada por falta de vitamina C se llama ___.",
+      "blank": "escorbuto",
+      "hints": [
+        "Empieza por E",
+        "Afectaba a marineros"
+      ],
+      "exp": "El escorbuto fue muy común entre marineros hasta el siglo XVIII. Se cura con cítricos ricos en vitamina C."
+    },
+    "q2": {
+      "q": "Ordena estos océanos de mayor a menor superficie:",
+      "type": "order",
+      "posLabels": [
+        "1º (mayor)",
+        "2º",
+        "3º",
+        "4º"
+      ],
+      "items": [
+        {
+          "n": "Pacífico",
+          "pos": 0
+        },
+        {
+          "n": "Atlántico",
+          "pos": 1
+        },
+        {
+          "n": "Índico",
+          "pos": 2
+        },
+        {
+          "n": "Ártico",
+          "pos": 3
+        }
+      ],
+      "exp": "Pacífico (165M km²) · Atlántico (106M km²) · Índico (70M km²) · Ártico (14M km²)."
+    }
+  },
+  "20260812": {
+    "q0": {
+      "q": "¿Qué país tiene más fronteras terrestres del mundo?",
+      "opts": [
+        "Brasil",
+        "Rusia",
+        "China",
+        "China y Rusia empatados"
+      ],
+      "ans": 3,
+      "exp": "China y Rusia empatan con 14 países fronterizos cada uno, el mayor número del mundo."
+    },
+    "q1": {
+      "q": "El compositor de las Variaciones Goldberg fue Johann Sebastian ___.",
+      "blank": "Bach",
+      "hints": [
+        "Empieza por B",
+        "Barroco alemán"
+      ],
+      "exp": "Johann Sebastian Bach compuso las Variaciones Goldberg en 1741: 30 variaciones sobre un aria, cima del Barroco."
+    },
+    "q2": {
+      "q": "Clasifica: ¿ríos que desembocan en el Mediterráneo o en el Atlántico?",
+      "cats": [
+        "Mediterráneo",
+        "Atlántico"
+      ],
+      "items": [
+        {
+          "n": "Ebro",
+          "c": 0
+        },
+        {
+          "n": "Tajo",
+          "c": 1
+        },
+        {
+          "n": "Nilo",
+          "c": 0
+        },
+        {
+          "n": "Amazonas",
+          "c": 1
+        },
+        {
+          "n": "Ródano",
+          "c": 0
+        },
+        {
+          "n": "Níger",
+          "c": 1
+        }
+      ],
+      "exp": "Mediterráneo: Ebro, Nilo, Ródano. Atlántico: Tajo, Amazonas, Níger."
+    }
+  }
+}
